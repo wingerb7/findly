@@ -1,0 +1,11 @@
+query,expected_type,precision@3,precision@5,mrr@5,cosine_avg_top5,result_count,latency_ms
+shirt blauw,Shirts,1.000,1.000,1.000,0.425,8,1072
+tshirt goedkoop,Tshirts,0.000,0.000,0.000,0.000,0,1106
+jurk rood,Dress,1.000,1.000,1.000,0.384,8,2057
+sneakers zwart,Casual Shoes,0.667,0.800,0.500,0.406,8,1053
+horloge dames zilver,Watches,1.000,1.000,1.000,0.392,8,1018
+handtas leer zwart,Handbags,1.000,1.000,1.000,0.413,8,1034
+sandalen wit,Sandals,1.000,0.600,1.000,0.429,8,981
+broeken blauw jeans,Jeans,1.000,1.000,1.000,0.455,8,1282
+schoenen heren budget,Casual Shoes,0.000,0.000,0.000,0.000,0,469
+tops women green,Tops,1.000,1.000,1.000,0.440,8,1041

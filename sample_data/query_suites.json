@@ -1,0 +1,67 @@
+{
+  "suites": [
+    {
+      "store_id": "home-shop",
+      "queries": [
+        "tafel 75 cm hoog 120 cm breed",
+        "salontafel 90 cm",
+        "kast 200 cm hoog",
+        "bureautafel 120 cm breed",
+        "tv meubel 160 cm eiken",
+        "stoel set 4 zwart",
+        "industrieel dressoir",
+        "goedkope tafel"
+      ]
+    },
+    {
+      "store_id": "tech-hub",
+      "queries": [
+        "laptop i7 16gb 512gb",
+        "gaming laptop rtx 4060",
+        "desktop ryzen 7 32gb",
+        "monitor 27 inch 144hz ips",
+        "ultrawide 34 inch",
+        "usb-c dock thunderbolt",
+        "router wifi 6 mesh",
+        "budget laptop"
+      ]
+    },
+    {
+      "store_id": "fashion-hq",
+      "queries": [
+        "jeans slim fit blauw",
+        "sneaker maat 44 wit",
+        "t-shirt katoen zwart maat M",
+        "hoodie oversized grijs",
+        "regenjas waterdicht",
+        "leren laarzen bruin",
+        "goedkope schoenen",
+        "premium jas boven 200"
+      ]
+    },
+    {
+      "store_id": "decor-house",
+      "queries": [
+        "bureau 120 cm breed",
+        "kast industrieel",
+        "boekenkast 40 cm diep",
+        "bijzettafel 50 cm hoog",
+        "premium kast",
+        "goedkope tafel"
+      ]
+    },
+    {
+      "store_id": "gadget-store",
+      "queries": [
+        "monitor 32 inch",
+        "pc 16gb",
+        "chromebook onder 400",
+        "koptelefoon noise cancelling",
+        "mechanisch toetsenbord",
+        "cheap laptop"
+      ]
+    }
+  ]
+}
+
+

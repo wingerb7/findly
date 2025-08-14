@@ -7,15 +7,20 @@ Contains analysis components:
 - Pattern learning for search optimization
 """
 
-from .baseline_generator import BaselineGenerator, StoreBaseline, CategoryBaseline, IntentBaseline
-from .pattern_learning import PatternLearningSystem, PatternSuggestion, LearnedPattern
+from .baseline_generator import (
+    BaselineGenerator,
+    CategoryBaseline,
+    IntentBaseline,
+    StoreBaseline,
+)
+from .pattern_learning import LearnedPattern, PatternLearningSystem, PatternSuggestion
 
 __all__ = [
-    'BaselineGenerator',
-    'StoreBaseline', 
-    'CategoryBaseline',
-    'IntentBaseline',
-    'PatternLearningSystem',
-    'PatternSuggestion',
-    'LearnedPattern'
-] 
+    "BaselineGenerator",
+    "StoreBaseline",
+    "CategoryBaseline",
+    "IntentBaseline",
+    "PatternLearningSystem",
+    "PatternSuggestion",
+    "LearnedPattern",
+]

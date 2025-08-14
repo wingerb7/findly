@@ -1,0 +1,9 @@
+query,expected_type,precision@3,precision@5,mrr@5,cosine_avg_top5,result_count,latency_ms
+laptop i7 16gb 512gb,,0.000,0.000,0.000,0.747,8,405
+gaming laptop rtx 4060,,0.000,0.000,0.000,0.609,8,319
+desktop ryzen 7 32gb,,0.000,0.000,0.000,0.714,8,621
+monitor 27 inch 144hz ips,,0.000,0.000,0.000,0.737,8,914
+ultrawide 34 inch,,0.000,0.000,0.000,0.593,8,260
+usb-c dock thunderbolt,,0.000,0.000,0.000,0.476,8,267
+router wifi 6 mesh,,0.000,0.000,0.000,0.422,8,321
+budget laptop,,0.000,0.000,0.000,0.000,0,883

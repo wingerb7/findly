@@ -13,19 +13,21 @@ Contains validation functions for:
 from .validation import (
     AISearchQuery,
     AnalyticsQuery,
-    sanitize_search_query,
-    validate_price_range,
     generate_secure_cache_key,
+    log_security_event,
+    sanitize_search_query,
+    validate_api_key,
+    validate_price_range,
     validate_rate_limit_identifier,
-    log_security_event
 )
 
 __all__ = [
-    'AISearchQuery',
-    'AnalyticsQuery',
-    'sanitize_search_query',
-    'validate_price_range',
-    'generate_secure_cache_key',
-    'validate_rate_limit_identifier',
-    'log_security_event'
-] 
+    "AISearchQuery",
+    "AnalyticsQuery",
+    "sanitize_search_query",
+    "validate_price_range",
+    "generate_secure_cache_key",
+    "validate_api_key",
+    "validate_rate_limit_identifier",
+    "log_security_event",
+]

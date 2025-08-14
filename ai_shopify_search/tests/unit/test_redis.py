@@ -1,5 +1,6 @@
-import redis
 import os
+
+import redis
 
 # Config (zelfde als in je project)
 REDIS_HOST = os.getenv("REDIS_HOST", "localhost")
@@ -13,7 +14,7 @@ r = redis.Redis(
     port=REDIS_PORT,
     db=REDIS_DB,
     password=REDIS_PASSWORD,
-    decode_responses=True
+    decode_responses=True,
 )
 
 try:

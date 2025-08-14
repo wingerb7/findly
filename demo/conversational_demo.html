@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Findly - Conversational AI Search Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .controls {
+            padding: 30px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .store-selector {
+            margin-bottom: 20px;
+        }
+
+        .store-selector label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .store-selector select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            background: white;
+        }
+
+        .search-section {
+            display: flex;
+            gap: 15px;
+            align-items: end;
+        }
+
+        .search-input {
+            flex: 1;
+        }
+
+        .search-input label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .search-input input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .search-input input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .search-btn {
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .search-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .conversation-section {
+            display: flex;
+            height: 600px;
+        }
+
+        .chat-panel {
+            width: 300px;
+            background: #f8f9fa;
+            border-right: 1px solid #e9ecef;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .chat-header {
+            padding: 20px;
+            background: #667eea;
+            color: white;
+            font-weight: bold;
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .message {
+            margin-bottom: 15px;
+            padding: 10px 15px;
+            border-radius: 15px;
+            max-width: 80%;
+        }
+
+        .message.user {
+            background: #667eea;
+            color: white;
+            margin-left: auto;
+        }
+
+        .message.system {
+            background: #e9ecef;
+            color: #333;
+        }
+
+        .chat-input {
+            padding: 20px;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .chat-input input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .results-panel {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .results-header {
+            margin-bottom: 20px;
+        }
+
+        .results-count {
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .refinements {
+            margin-bottom: 20px;
+        }
+
+        .refinements h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .refinement-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .refinement-btn {
+            padding: 8px 16px;
+            background: #f8f9fa;
+            border: 2px solid #ddd;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .refinement-btn:hover {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .refinement-btn.quick {
+            background: #28a745;
+            color: white;
+            border-color: #28a745;
+        }
+
+        .refinement-btn.quick:hover {
+            background: #218838;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: white;
+            border: 1px solid #e9ecef;
+            border-radius: 12px;
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #f8f9fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product-image .no-image {
+            color: #999;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .product-title {
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .product-price {
+            font-size: 1.3em;
+            color: #28a745;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .product-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-bottom: 10px;
+        }
+
+        .product-tag {
+            background: #f8f9fa;
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+            color: #666;
+        }
+
+        .product-similarity {
+            font-size: 12px;
+            color: #999;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+        }
+
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .session-info {
+            background: #e7f3ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .modifications {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 Findly Conversational AI Search</h1>
+            <p>Multi-store AI-powered search met conversational refinements</p>
+        </div>
+
+        <div class="controls">
+            <div class="store-selector">
+                <label for="storeSelect">Kies een winkel:</label>
+                <select id="storeSelect">
+                    <option value="test-store">👖 Test Store - Broeken Demo (150 producten)</option>
+   
+                </select>
+            </div>
+
+            <div class="search-section">
+                <div class="search-input">
+                    <label for="searchInput">Zoekopdracht:</label>
+                    <input type="text" id="searchInput" placeholder="bijv. jeans, skinny broek, maat M blauw..." value="jeans">
+                </div>
+                <button class="search-btn" onclick="performSearch()">🔍 Zoeken</button>
+            </div>
+        </div>
+
+        <div class="conversation-section">
+            <div class="chat-panel">
+                <div class="chat-header">
+                    💬 Conversational Refinements
+                </div>
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message system">
+                        Welkom! Zoek naar producten en gebruik de refinement knoppen of typ natuurlijke feedback.
+                    </div>
+                </div>
+                <div class="chat-input">
+                    <input type="text" id="chatInput" placeholder="bijv. 'duurder', 'meer blauw', 'iets anders'..." onkeypress="handleChatKeyPress(event)">
+                </div>
+            </div>
+
+            <div class="results-panel">
+                <div class="results-header">
+                    <div class="results-count" id="resultsCount">Start met zoeken...</div>
+                    <div class="session-info" id="sessionInfo" style="display: none;"></div>
+                    <div class="modifications" id="modifications" style="display: none;"></div>
+                    
+                    <div class="refinements">
+                        <h3>💡 Conversational Refinements</h3>
+                        <div class="refinement-buttons" id="refinementButtons">
+                            <button class="refinement-btn quick" onclick="sendRefinement('skinny fit')">👖 Skinny fit</button>
+                            <button class="refinement-btn quick" onclick="sendRefinement('slim fit')">📏 Slim fit</button>
+                            <button class="refinement-btn quick" onclick="sendRefinement('meer blauw')">🔵 Meer blauw</button>
+                            <button class="refinement-btn quick" onclick="sendRefinement('maat M')">📐 Maat M</button>
+                            <button class="refinement-btn quick" onclick="sendRefinement('duurder')">💰 Duurder</button>
+                            <button class="refinement-btn quick" onclick="sendRefinement('goedkoper')">💸 Goedkoper</button>
+                            <button class="refinement-btn quick" onclick="sendRefinement('stretch')">🤸 Stretch</button>
+                            <button class="refinement-btn quick" onclick="sendRefinement('vintage')">✨ Vintage</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="resultsContainer">
+                    <div class="loading">Start met zoeken om resultaten te zien...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentSessionId = null;
+        let currentStoreId = 'test-store';
+
+        // Store information
+        const stores = {
+            'test-store': { name: 'Test Store - Broeken Demo', count: 150 },
+            'sportkleding-pro': { name: 'SportKleding Pro', count: 1875 },
+            'fashion-forward': { name: 'Fashion Forward', count: 1125 },
+            'interieur-haven': { name: 'Interieur Haven', count: 120 },
+            'interieur-premium': { name: 'Interieur Premium', count: 120 },
+            'merkkleding-elite': { name: 'MerkKleding Elite', count: 120 },
+            'kettingen-sieraden': { name: 'Kettingen & Sieraden', count: 120 }
+        };
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('storeSelect').addEventListener('change', function() {
+                currentStoreId = this.value;
+                // Clear results when changing store
+                document.getElementById('resultsContainer').innerHTML = '<div class="loading">Winkel gewijzigd. Start een nieuwe zoekopdracht...</div>';
+                document.getElementById('sessionInfo').style.display = 'none';
+                document.getElementById('modifications').style.display = 'none';
+                currentSessionId = null;
+            });
+        });
+
+        async function performSearch() {
+            const query = document.getElementById('searchInput').value.trim();
+            if (!query) return;
+
+            const resultsContainer = document.getElementById('resultsContainer');
+            resultsContainer.innerHTML = '<div class="loading">🔍 Zoeken...</div>';
+
+            try {
+                const response = await fetch(`http://localhost:8000/api/products/search?query=${encodeURIComponent(query)}&store_id=${currentStoreId}&limit=10&similarity_threshold=0.1`, {
+                    method: 'GET',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+
+                const data = await response.json();
+                
+                // Create a fake session ID for UI compatibility
+                currentSessionId = 'simple-search-' + Date.now();
+                
+                // Update UI
+                displayResults(data);
+                displaySessionInfo(data);
+                addChatMessage('user', `Zoekopdracht: "${query}"`);
+                addChatMessage('system', `Gevonden: ${data.results.length} producten (${data.search_type} search)`);
+                
+                // Show search stats
+                if (data.filters && data.filters.similarity_threshold) {
+                    addChatMessage('system', `Similarity threshold: ${data.filters.similarity_threshold}`);
+                }
+
+            } catch (error) {
+                console.error('Search error:', error);
+                resultsContainer.innerHTML = `<div class="error">❌ Zoekfout: ${error.message}</div>`;
+            }
+        }
+
+        async function sendRefinement(feedback) {
+            if (!currentSessionId) {
+                alert('Start eerst een zoekopdracht!');
+                return;
+            }
+
+            // Create a new search query based on feedback
+            const originalQuery = document.getElementById('searchInput').value;
+            let newQuery = originalQuery;
+            
+            // Simple query modifications based on feedback
+            if (feedback.includes('duurder')) {
+                newQuery = originalQuery + ' premium expensive';
+            } else if (feedback.includes('goedkoper')) {
+                newQuery = originalQuery + ' budget cheap';
+            } else if (feedback.includes('meer blauw')) {
+                newQuery = originalQuery + ' blue';
+            } else if (feedback.includes('meer rood')) {
+                newQuery = originalQuery + ' red';
+            } else if (feedback.includes('iets anders')) {
+                newQuery = originalQuery + ' different style';
+            } else {
+                newQuery = originalQuery + ' ' + feedback;
+            }
+
+            const resultsContainer = document.getElementById('resultsContainer');
+            resultsContainer.innerHTML = '<div class="loading">🔄 Refinement verwerken...</div>';
+
+            try {
+                const response = await fetch(`http://localhost:8000/api/products/search?query=${encodeURIComponent(newQuery)}&store_id=${currentStoreId}&limit=10&similarity_threshold=0.1`, {
+                    method: 'GET',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+
+                const data = await response.json();
+                
+                // Update UI
+                displayResults(data);
+                displaySessionInfo({...data, query: newQuery});
+                addChatMessage('user', feedback);
+                addChatMessage('system', `Nieuwe zoekopdracht: "${newQuery}" → ${data.results.length} producten`);
+
+            } catch (error) {
+                console.error('Refinement error:', error);
+                resultsContainer.innerHTML = `<div class="error">❌ Refinement fout: ${error.message}</div>`;
+            }
+        }
+
+        function displayResults(data) {
+            const resultsContainer = document.getElementById('resultsContainer');
+            const resultsCount = document.getElementById('resultsCount');
+            
+            resultsCount.textContent = `${data.results.length} resultaten gevonden`;
+            
+            if (data.results.length === 0) {
+                resultsContainer.innerHTML = '<div class="loading">Geen resultaten gevonden. Probeer een andere zoekopdracht.</div>';
+                return;
+            }
+
+            const productsHtml = data.results.map(product => {
+                return `
+                    <div class="product-card">
+                        <div class="product-title">${product.title}</div>
+                        <div class="product-price">€${product.price?.toFixed(2) || 'N/A'}</div>
+                        <div class="product-tags">
+                            ${(product.tags || []).slice(0, 3).map(tag => `<span class="product-tag">${tag}</span>`).join('')}
+                        </div>
+                        <div class="product-similarity">
+                            Score: ${product.score?.toFixed(3) || product.similarity?.toFixed(3) || 'N/A'}
+                            ${product.distance ? `| Distance: ${product.distance.toFixed(3)}` : ''}
+                            ${product.search_type ? ` (${product.search_type})` : ''}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            resultsContainer.innerHTML = `<div class="products-grid">${productsHtml}</div>`;
+        }
+
+        function displaySessionInfo(data) {
+            const sessionInfo = document.getElementById('sessionInfo');
+            sessionInfo.style.display = 'block';
+            sessionInfo.innerHTML = `
+                <strong>Session ID:</strong> ${data.session_id}<br>
+                <strong>Query:</strong> "${data.query}"<br>
+                <strong>Store:</strong> ${stores[currentStoreId]?.name}
+            `;
+        }
+
+        function displayModifications(modifications) {
+            if (!modifications) return;
+            
+            const modificationsDiv = document.getElementById('modifications');
+            modificationsDiv.style.display = 'block';
+            
+            let changes = [];
+            if (modifications.filters_changed) {
+                Object.entries(modifications.filters_changed).forEach(([key, value]) => {
+                    if (key === 'max_price') changes.push(`Max prijs: €${value}`);
+                    if (key === 'min_price') changes.push(`Min prijs: €${value}`);
+                    if (key === 'color') changes.push(`Kleur: ${value}`);
+                    if (key === 'style') changes.push(`Stijl: ${value}`);
+                });
+            }
+            
+            modificationsDiv.innerHTML = `
+                <strong>🔧 Toegepaste wijzigingen:</strong><br>
+                <strong>Feedback:</strong> "${modifications.feedback}"<br>
+                <strong>Interpretatie:</strong> ${modifications.interpretation?.action || 'N/A'}<br>
+                ${changes.length > 0 ? `<strong>Filters:</strong> ${changes.join(', ')}` : ''}
+            `;
+        }
+
+        function displayRefinements(refinements) {
+            const refinementButtons = document.getElementById('refinementButtons');
+            
+            // Keep quick buttons
+            const quickButtons = refinementButtons.querySelectorAll('.quick');
+            refinementButtons.innerHTML = '';
+            quickButtons.forEach(btn => refinementButtons.appendChild(btn));
+            
+            // Add AI-generated refinements
+            refinements.slice(0, 5).forEach(refinement => {
+                const button = document.createElement('button');
+                button.className = 'refinement-btn';
+                button.textContent = refinement.title;
+                button.onclick = () => sendRefinement(refinement.title);
+                refinementButtons.appendChild(button);
+            });
+        }
+
+        function addChatMessage(type, message) {
+            const chatMessages = document.getElementById('chatMessages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${type}`;
+            messageDiv.textContent = message;
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function handleChatKeyPress(event) {
+            if (event.key === 'Enter') {
+                const input = document.getElementById('chatInput');
+                const feedback = input.value.trim();
+                if (feedback) {
+                    sendRefinement(feedback);
+                    input.value = '';
+                }
+            }
+        }
+
+        // Auto-search on Enter
+        document.getElementById('searchInput').addEventListener('keypress', function(event) {
+            if (event.key === 'Enter') {
+                performSearch();
+            }
+        });
+    </script>
+</body>
+</html> 

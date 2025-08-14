@@ -20,8 +20,8 @@ Test Coverage:
 
 __all__ = [
     "test_full_search_flow",
-    "test_service_orchestration", 
+    "test_service_orchestration",
     "test_database_cache_integration",
     "test_security_privacy_integration",
-    "test_performance_load_integration"
-] 
+    "test_performance_load_integration",
+]

@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Findly Analytics Dashboard</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 24px; }
+      .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+      input, select, button { padding: 8px 10px; font-size: 14px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 16px; }
+      .card { border: 1px solid #e5e5e5; border-radius: 8px; padding: 12px; }
+      h3 { margin: 0 0 8px 0; font-size: 16px; }
+      table { width: 100%; border-collapse: collapse; font-size: 13px; }
+      th, td { padding: 6px 8px; border-bottom: 1px solid #eee; text-align: left; }
+      .muted { color: #666; font-size: 12px; }
+      pre { font-size: 12px; background: #fafafa; padding: 8px; border-radius: 6px; overflow: auto; }
+    </style>
+  </head>
+  <body>
+    <h2>Findly Analytics Dashboard</h2>
+    <div class="row">
+      <select id="store">
+        <option value="">Overall</option>
+        <option>home-shop</option>
+        <option>tech-hub</option>
+        <option>fashion-hq</option>
+        <option>decor-house</option>
+        <option>gadget-store</option>
+        <option>fashion-kaggle</option>
+      </select>
+      <input id="days" type="number" value="30" min="1" max="365" />
+      <button id="load">Load</button>
+    </div>
+
+    <div id="summary" class="muted"></div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>KPIs</h3>
+        <div id="kpis"></div>
+      </div>
+      <div class="card">
+        <h3>Top Queries</h3>
+        <table id="topq"><thead><tr><th>Query</th><th>Count</th></tr></thead><tbody></tbody></table>
+      </div>
+      <div class="card">
+        <h3>Store Usage</h3>
+        <table id="stores"><thead><tr><th>Store</th><th>Count</th></tr></thead><tbody></tbody></table>
+      </div>
+      <div class="card">
+        <h3>Daily Counts</h3>
+        <pre id="daily"></pre>
+      </div>
+      <div class="card">
+        <h3>Prompt Patterns</h3>
+        <div class="row muted">Top tokens, paren en stacks (laatste window)</div>
+        <div class="row">
+          <div style="flex:1">
+            <strong>Tokens</strong>
+            <table id="pt_tokens"><thead><tr><th>Token</th><th>Count</th></tr></thead><tbody></tbody></table>
+          </div>
+          <div style="flex:1">
+            <strong>Overgangen</strong>
+            <table id="pt_pairs"><thead><tr><th>Van → Naar</th><th>Count</th></tr></thead><tbody></tbody></table>
+          </div>
+        </div>
+        <div style="margin-top:8px">
+          <strong>Stacks</strong>
+          <table id="pt_stacks"><thead><tr><th>Stack</th><th>Count</th></tr></thead><tbody></tbody></table>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const $ = (id) => document.getElementById(id);
+      async function load() {
+        const store = $("store").value;
+        const days = parseInt($("days").value || '30', 10);
+        const url = store
+          ? `/api/analytics/summary/store/${encodeURIComponent(store)}?days=${days}`
+          : `/api/analytics/summary?days=${days}`;
+        const resp = await fetch(url);
+        const data = await resp.json();
+        $("summary").textContent = `Scope: ${store || 'overall'} | window: ${days} days`;
+        $("kpis").innerHTML = `
+          <div>Total searches: <strong>${data.total_searches || 0}</strong></div>
+          <div>Avg response: <strong>${(data.avg_response_time_ms || 0).toFixed(1)} ms</strong></div>
+          <div>Avg results: <strong>${(data.avg_results_count || 0).toFixed(2)}</strong></div>
+        `;
+        const tq = data.top_queries || [];
+        const tbodyQ = $("topq").querySelector('tbody');
+        tbodyQ.innerHTML = tq.map(x => `<tr><td>${x.query}</td><td>${x.count}</td></tr>`).join('');
+        const su = data.store_usage || {};
+        const tbodyS = $("stores").querySelector('tbody');
+        tbodyS.innerHTML = Object.entries(su).map(([k,v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join('');
+        const daily = data.daily_counts || {};
+        $("daily").textContent = JSON.stringify(daily, null, 2);
+
+        // Load prompt patterns
+        const ppUrl = `/api/analytics/prompt_patterns?days=${days}` + (store ? `&store_id=${encodeURIComponent(store)}` : '');
+        const pp = await (await fetch(ppUrl)).json();
+        const tbTok = $("pt_tokens").querySelector('tbody');
+        const tbPair = $("pt_pairs").querySelector('tbody');
+        const tbStack = $("pt_stacks").querySelector('tbody');
+        tbTok.innerHTML = (pp.top_tokens || []).map(x => `<tr><td>${x.pattern}</td><td>${x.count}</td></tr>`).join('');
+        tbPair.innerHTML = (pp.top_pairs || []).map(x => `<tr><td>${x.pattern}</td><td>${x.count}</td></tr>`).join('');
+        tbStack.innerHTML = (pp.top_stacks || []).map(x => `<tr><td>${x.pattern}</td><td>${x.count}</td></tr>`).join('');
+      }
+      $("load").addEventListener('click', load);
+      load();
+    </script>
+  </body>
+  </html>
+
+

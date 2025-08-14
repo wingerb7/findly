@@ -1,0 +1,103 @@
+[
+  {
+    "store_id": "home-shop",
+    "shopify_id": "tbl-1001",
+    "title": "Eettafel Eiken 200x90x75",
+    "description": "Massief eiken eettafel, gezandstraald.",
+    "vendor": "CasaNova",
+    "product_type": "Tafel",
+    "price": 899.0,
+    "image_url": null,
+    "tags": ["tafel", "eetkamer", "eiken"],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {"length": "200 cm", "width": "90 cm", "height": "75 cm"},
+      "materials": ["eiken"],
+      "colors": ["naturel"]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "coffee-2001",
+    "title": "Salontafel Rond 90cm",
+    "description": "Ronde salontafel met metalen onderstel.",
+    "vendor": "CasaNova",
+    "product_type": "Tafel",
+    "price": 249.0,
+    "image_url": null,
+    "tags": ["salontafel", "rond"],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {"diameter": "90 cm", "height": "40 cm"},
+      "materials": ["hout", "metaal"],
+      "colors": ["zwart"]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "lt-5001",
+    "title": "Laptop Pro 15 i7 16GB 512GB",
+    "description": "15 inch, RTX 4050, backlit keyboard.",
+    "vendor": "BrandX",
+    "product_type": "Laptop",
+    "price": 1399.0,
+    "image_url": null,
+    "tags": ["laptop", "i7", "16gb", "ssd"],
+    "status": "active",
+    "product_attributes": {
+      "specs": {"cpu": "Intel i7", "ram": "16GB", "storage": "512GB SSD", "gpu": "RTX 4050"},
+      "dimensions": {"width": "35.5 cm", "height": "1.8 cm", "depth": "23.5 cm"}
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "lt-5002",
+    "title": "Laptop Air 14 i5 8GB 256GB",
+    "description": "14 inch, lichtgewicht.",
+    "vendor": "BrandY",
+    "product_type": "Laptop",
+    "price": 799.0,
+    "image_url": null,
+    "tags": ["laptop", "i5", "8gb", "ssd"],
+    "status": "active",
+    "product_attributes": {
+      "specs": {"cpu": "Intel i5", "ram": "8GB", "storage": "256GB SSD"}
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "shoe-9001",
+    "title": "Sneaker Runner X",
+    "description": "Lichtgewicht sneaker voor dagelijks gebruik.",
+    "vendor": "UrbanFeet",
+    "product_type": "Schoenen",
+    "price": 119.0,
+    "image_url": null,
+    "tags": ["sneaker", "sportief", "unisex"],
+    "status": "active",
+    "product_attributes": {
+      "sizes": ["40", "41", "42", "43", "44"],
+      "colors": ["wit", "zwart"],
+      "materials": ["mesh", "rubber"]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "jeans-7001",
+    "title": "Jeans Slim Fit",
+    "description": "Denim met lichte stretch.",
+    "vendor": "BlueDenim",
+    "product_type": "Broek",
+    "price": 89.0,
+    "image_url": null,
+    "tags": ["jeans", "slim", "denim"],
+    "status": "active",
+    "product_attributes": {
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["blauw"],
+      "materials": ["katoen", "elastaan"]
+    }
+  }
+]
+
+

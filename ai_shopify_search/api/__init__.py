@@ -10,6 +10,4 @@ Contains API-related components:
 
 from .error_handlers import error_handler_middleware
 
-__all__ = [
-    'error_handler_middleware'
-] 
+__all__ = ["error_handler_middleware"]

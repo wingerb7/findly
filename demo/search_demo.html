@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Findly AI Search Demo</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 24px; }
+      .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+      input, select, button { padding: 8px 10px; font-size: 14px; }
+      #results { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+      .card { border: 1px solid #e5e5e5; border-radius: 8px; padding: 12px; }
+      .muted { color: #666; font-size: 12px; }
+      .price { font-weight: 600; }
+      .meta { margin-top: 4px; font-size: 12px; color: #555; }
+    </style>
+  </head>
+  <body>
+    <h2>Findly AI Search Demo</h2>
+    <div class="row">
+      <select id="store">
+        <option value="">All stores</option>
+        <option>home-shop</option>
+        <option>tech-hub</option>
+        <option>fashion-hq</option>
+        <option>decor-house</option>
+        <option>gadget-store</option>
+      </select>
+      <input id="query" size="40" placeholder="zoek bv: 'salontafel 90 cm' of 'laptop i7 16gb'" />
+      <input id="minp" type="number" step="1" placeholder="min €" />
+      <input id="maxp" type="number" step="1" placeholder="max €" />
+      <button id="go">Zoek</button>
+    </div>
+    <div id="summary" class="muted"></div>
+    <div id="results"></div>
+
+    <script>
+      const $ = (id) => document.getElementById(id);
+      const fmt = (n) => (typeof n === 'number' ? `€${n.toFixed(2)}` : '');
+      async function search() {
+        const payload = {
+          query: $("query").value.trim(),
+          page: 1,
+          limit: 20,
+          similarity_threshold: 0.3,
+        };
+        if ($("store").value) payload.store_id = $("store").value;
+        const minp = parseFloat($("minp").value);
+        const maxp = parseFloat($("maxp").value);
+        if (!Number.isNaN(minp)) payload.min_price = minp;
+        if (!Number.isNaN(maxp)) payload.max_price = maxp;
+
+        const resp = await fetch("/api/products/search", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await resp.json();
+        $("summary").textContent = `Query: "${payload.query}" | results: ${data.results?.length ?? 0}`;
+        const root = $("results");
+        root.innerHTML = "";
+        (data.results || []).forEach((r) => {
+          const div = document.createElement("div");
+          div.className = "card";
+          div.innerHTML = `
+            <div><strong>${r.title || 'Untitled'}</strong></div>
+            <div class="price">${fmt(r.price)}</div>
+            <div class="meta">${r.vendor || ''} ${r.product_type ? ' • ' + r.product_type : ''}</div>
+            <div class="muted">${r.description || ''}</div>
+          `;
+          root.appendChild(div);
+        });
+      }
+      $("go").addEventListener("click", search);
+      $("query").addEventListener("keydown", (e) => { if (e.key === 'Enter') search(); });
+    </script>
+  </body>
+  </html>
+
+

@@ -1,0 +1,21 @@
+{
+  "suites": [
+    {
+      "store_id": "fashion-kaggle",
+      "queries": [
+        { "stack": ["shirt", "blauw"] },
+        { "stack": ["tshirt", "goedkoop"] },
+        { "stack": ["jurk", "rood"] },
+        { "stack": ["sneakers", "zwart"] },
+        { "stack": ["horloge", "dames", "zilver"] },
+        { "stack": ["handtas", "leer", "zwart"] },
+        { "stack": ["sandalen", "wit"] },
+        { "stack": ["broeken", "blauw", "jeans"] },
+        { "stack": ["schoenen", "heren", "budget"] },
+        { "stack": ["tops", "women", "green"] }
+      ]
+    }
+  ]
+}
+
+

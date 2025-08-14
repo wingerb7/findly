@@ -1,0 +1,15 @@
+[flake8]
+max-line-length = 88
+extend-ignore = E203, W503
+exclude =
+    .git,
+    __pycache__,
+    build,
+    dist,
+    ai_shopify_search/ai_shopify_search.egg-info,
+    ai_shopify_search/logs,
+    ai_shopify_search/htmlcov,
+    ai_shopify_search/.pytest_cache,
+    ai_shopify_search/tests,
+    tests
+

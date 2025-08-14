@@ -89,3 +89,5 @@ coverage.xml
 *.cover
 .hypothesis/
 .pytest_cache/ 
+# Ignore Kaggle images
+static/kaggle_fashion/

@@ -1,0 +1,7909 @@
+[
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-1",
+    "title": "Monitor 32 inch VA",
+    "description": "Monitor van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Monitor",
+    "price": 2254.87,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "zwart",
+        "grijs"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-2",
+    "title": "Laptop X 14",
+    "description": "Laptop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Laptop",
+    "price": 1182.65,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "16GB",
+        "storage": "256GB SSD",
+        "gpu": "RX 6600"
+      }
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-3",
+    "title": "Laptop Plus 14",
+    "description": "Laptop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Laptop",
+    "price": 1204.9,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "32GB",
+        "storage": "512GB SSD"
+      },
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-4",
+    "title": "Laptop X 16",
+    "description": "Laptop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Laptop",
+    "price": 1576.04,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "8GB",
+        "storage": "256GB SSD"
+      },
+      "colors": [
+        "groen"
+      ],
+      "materials": [
+        "katoen",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-5",
+    "title": "Monitor 24 inch VA",
+    "description": "Monitor van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Monitor",
+    "price": 1591.2,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "IPS"
+      },
+      "materials": [
+        "leer",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-6",
+    "title": "Kast Eiken",
+    "description": "Kast van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Kast",
+    "price": 1098.71,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "175 cm",
+        "width": "56 cm",
+        "height": "57 cm"
+      }
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-7",
+    "title": "Broek Classic",
+    "description": "Broek van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Broek",
+    "price": 193.36,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        "rood"
+      ],
+      "materials": [
+        "metaal",
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-8",
+    "title": "Laptop Pro 16",
+    "description": "Laptop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Laptop",
+    "price": 1534.07,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-9",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Monitor",
+    "price": 1650.45,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "IPS"
+      },
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-10",
+    "title": "Bureau Eiken",
+    "description": "Bureau van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Bureau",
+    "price": 797.88,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "142 cm",
+        "width": "109 cm",
+        "height": "123 cm"
+      },
+      "colors": [
+        "wit"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-11",
+    "title": "Stoel Decora",
+    "description": "Stoel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Stoel",
+    "price": 931.49,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "blauw",
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-12",
+    "title": "Laptop Pro 14",
+    "description": "Laptop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Laptop",
+    "price": 1184.96,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "8GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "natuurlijk",
+        "wit"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-13",
+    "title": "Schoenen Classic",
+    "description": "Schoenen van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Schoenen",
+    "price": 98.1,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "rood"
+      ],
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-14",
+    "title": "Monitor 24 inch IPS",
+    "description": "Monitor van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Monitor",
+    "price": 1162.8,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-15",
+    "title": "Laptop Air 14",
+    "description": "Laptop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Laptop",
+    "price": 1044.25,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "16GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-16",
+    "title": "Stoel Wood&Steel",
+    "description": "Stoel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Stoel",
+    "price": 479.33,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {}
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-17",
+    "title": "Laptop Air 15",
+    "description": "Laptop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Laptop",
+    "price": 2315.44,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "32GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 4050"
+      }
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-18",
+    "title": "Schoenen Basic",
+    "description": "Schoenen van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Schoenen",
+    "price": 111.01,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-19",
+    "title": "Stoel Interieur Haven",
+    "description": "Stoel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Stoel",
+    "price": 389.23,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {}
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-20",
+    "title": "Kast Eiken",
+    "description": "Kast van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Kast",
+    "price": 1374.51,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "194 cm",
+        "width": "101 cm",
+        "height": "118 cm"
+      },
+      "materials": [
+        "rubber",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-21",
+    "title": "Desktop Plus 16",
+    "description": "Desktop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Desktop",
+    "price": 646.04,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "32GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "grijs",
+        "blauw"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-22",
+    "title": "Laptop X 15",
+    "description": "Laptop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Laptop",
+    "price": 2414.47,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "blauw"
+      ],
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-23",
+    "title": "Stoel NordicHome",
+    "description": "Stoel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Stoel",
+    "price": 762.61,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-24",
+    "title": "Kast Eiken",
+    "description": "Kast van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Kast",
+    "price": 715.49,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "146 cm",
+        "width": "93 cm",
+        "height": "201 cm"
+      }
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-25",
+    "title": "Laptop Plus 15",
+    "description": "Laptop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Laptop",
+    "price": 1385.57,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "16GB",
+        "storage": "1TB SSD"
+      },
+      "materials": [
+        "leer",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-26",
+    "title": "Monitor 24 inch IPS",
+    "description": "Monitor van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Monitor",
+    "price": 1654.9,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "rood",
+        "blauw"
+      ],
+      "materials": [
+        "mesh",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-27",
+    "title": "Monitor 24 inch IPS",
+    "description": "Monitor van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Monitor",
+    "price": 1361.14,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "VA"
+      },
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-28",
+    "title": "Laptop Pro 15",
+    "description": "Laptop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Laptop",
+    "price": 1209.58,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 4050"
+      }
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-29",
+    "title": "Tafel Industrieel",
+    "description": "Tafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Tafel",
+    "price": 759.1,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "90 cm",
+        "width": "72 cm",
+        "height": "168 cm"
+      },
+      "colors": [
+        "blauw"
+      ],
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-30",
+    "title": "Monitor 27 inch IPS",
+    "description": "Monitor van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Monitor",
+    "price": 555.27,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "VA"
+      },
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-31",
+    "title": "Monitor 27 inch VA",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 2165.03,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "TN"
+      },
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-32",
+    "title": "Kast Hout",
+    "description": "Kast van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Kast",
+    "price": 800.14,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "86 cm",
+        "width": "93 cm",
+        "height": "103 cm"
+      },
+      "colors": [
+        "rood",
+        "blauw"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-33",
+    "title": "Laptop Air 15",
+    "description": "Laptop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Laptop",
+    "price": 2436.15,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "8GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "zwart"
+      ],
+      "materials": [
+        "leer",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-34",
+    "title": "Bureau Hout",
+    "description": "Bureau van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Bureau",
+    "price": 1310.25,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "190 cm",
+        "width": "55 cm",
+        "height": "172 cm"
+      }
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-35",
+    "title": "Laptop Pro 16",
+    "description": "Laptop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Laptop",
+    "price": 613.38,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "16GB",
+        "storage": "256GB SSD"
+      },
+      "colors": [
+        "blauw",
+        "grijs"
+      ],
+      "materials": [
+        "mesh",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-36",
+    "title": "Monitor 27 inch IPS",
+    "description": "Monitor van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Monitor",
+    "price": 2441.65,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "groen",
+        "zwart"
+      ],
+      "materials": [
+        "hout",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-37",
+    "title": "Bureau Scandinavisch",
+    "description": "Bureau van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Bureau",
+    "price": 1030.26,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "192 cm",
+        "width": "75 cm",
+        "height": "61 cm"
+      },
+      "materials": [
+        "eiken",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-38",
+    "title": "Desktop Air 16",
+    "description": "Desktop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Desktop",
+    "price": 2124.01,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "wit",
+        "grijs"
+      ],
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-39",
+    "title": "Bureau Hout",
+    "description": "Bureau van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Bureau",
+    "price": 162.04,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "131 cm",
+        "width": "84 cm",
+        "height": "209 cm"
+      },
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-40",
+    "title": "Stoel Interieur Haven",
+    "description": "Stoel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Stoel",
+    "price": 932.56,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "groen"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-41",
+    "title": "Bureau Hout",
+    "description": "Bureau van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Bureau",
+    "price": 112.51,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "156 cm",
+        "width": "49 cm",
+        "height": "52 cm"
+      },
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-42",
+    "title": "Shirt Basic",
+    "description": "Shirt van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Shirt",
+    "price": 33.43,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "rood",
+        "groen"
+      ],
+      "materials": [
+        "polyester",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-43",
+    "title": "Desktop Air 16",
+    "description": "Desktop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Desktop",
+    "price": 657.16,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "8GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 4050"
+      }
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-44",
+    "title": "Desktop X 16",
+    "description": "Desktop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Desktop",
+    "price": 1581.29,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "32GB",
+        "storage": "1TB SSD",
+        "gpu": "RX 6600"
+      },
+      "colors": [
+        "groen"
+      ],
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-45",
+    "title": "Desktop Pro 15",
+    "description": "Desktop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Desktop",
+    "price": 1274.59,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "16GB",
+        "storage": "256GB SSD"
+      },
+      "colors": [
+        "groen",
+        "grijs"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-46",
+    "title": "Laptop Pro 16",
+    "description": "Laptop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Laptop",
+    "price": 2402.58,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "8GB",
+        "storage": "256GB SSD",
+        "gpu": "RX 6600"
+      },
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-47",
+    "title": "Monitor 24 inch IPS",
+    "description": "Monitor van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Monitor",
+    "price": 928.41,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "TN"
+      },
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-48",
+    "title": "Monitor 24 inch VA",
+    "description": "Monitor van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Monitor",
+    "price": 2471.37,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "grijs"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-49",
+    "title": "Kast Hout",
+    "description": "Kast van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Kast",
+    "price": 534.84,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "215 cm",
+        "width": "79 cm",
+        "height": "47 cm"
+      },
+      "colors": [
+        "blauw",
+        "wit"
+      ],
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-50",
+    "title": "Monitor 24 inch VA",
+    "description": "Monitor van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Monitor",
+    "price": 1369.57,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "groen",
+        "wit"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-51",
+    "title": "Desktop Air 16",
+    "description": "Desktop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Desktop",
+    "price": 1668.81,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 3050"
+      },
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-52",
+    "title": "Monitor 24 inch IPS",
+    "description": "Monitor van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Monitor",
+    "price": 2258.33,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "TN"
+      },
+      "materials": [
+        "rubber",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-53",
+    "title": "Laptop Pro 14",
+    "description": "Laptop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Laptop",
+    "price": 653.9,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "8GB",
+        "storage": "512GB SSD"
+      },
+      "colors": [
+        "grijs",
+        "blauw"
+      ],
+      "materials": [
+        "eiken",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-54",
+    "title": "Laptop Plus 15",
+    "description": "Laptop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Laptop",
+    "price": 2278.48,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "gpu": "RX 6600"
+      },
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "metaal",
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-55",
+    "title": "Desktop Pro 14",
+    "description": "Desktop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Desktop",
+    "price": 1860.5,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "groen",
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-56",
+    "title": "Salontafel Scandinavisch",
+    "description": "Salontafel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Salontafel",
+    "price": 888.72,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "105 cm",
+        "height": "32 cm"
+      },
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-57",
+    "title": "Schoenen Runner",
+    "description": "Schoenen van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Schoenen",
+    "price": 211.45,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "groen",
+        "blauw"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-58",
+    "title": "Shirt Classic",
+    "description": "Shirt van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Shirt",
+    "price": 276.06,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        "rood"
+      ],
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-59",
+    "title": "Monitor 27 inch IPS",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 487.77,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "grijs",
+        "zwart"
+      ],
+      "materials": [
+        "hout",
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-60",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 1670.01,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "IPS"
+      },
+      "colors": [
+        "groen",
+        "rood"
+      ],
+      "materials": [
+        "polyester",
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-61",
+    "title": "Salontafel Scandinavisch",
+    "description": "Salontafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Salontafel",
+    "price": 756.88,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "79 cm",
+        "height": "43 cm"
+      },
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-62",
+    "title": "Desktop X 14",
+    "description": "Desktop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Desktop",
+    "price": 2189.34,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "8GB",
+        "storage": "256GB SSD",
+        "gpu": "RX 6600"
+      },
+      "colors": [
+        "groen"
+      ],
+      "materials": [
+        "metaal",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-63",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 812.43,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "IPS"
+      }
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-64",
+    "title": "Tafel Industrieel",
+    "description": "Tafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Tafel",
+    "price": 616.97,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "125 cm",
+        "width": "71 cm",
+        "height": "92 cm"
+      },
+      "materials": [
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-65",
+    "title": "Stoel CasaNova",
+    "description": "Stoel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Stoel",
+    "price": 654.55,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "blauw"
+      ],
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-66",
+    "title": "Stoel Decora",
+    "description": "Stoel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Stoel",
+    "price": 238.21,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "blauw"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-67",
+    "title": "Salontafel Scandinavisch",
+    "description": "Salontafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Salontafel",
+    "price": 413.54,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "97 cm",
+        "height": "37 cm"
+      },
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-68",
+    "title": "Monitor 27 inch VA",
+    "description": "Monitor van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Monitor",
+    "price": 1484.34,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "IPS"
+      },
+      "colors": [
+        "grijs"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-69",
+    "title": "Stoel Interieur Haven",
+    "description": "Stoel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Stoel",
+    "price": 973.13,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "metaal",
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-70",
+    "title": "Tafel Scandinavisch",
+    "description": "Tafel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Tafel",
+    "price": 889.33,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "195 cm",
+        "width": "90 cm",
+        "height": "40 cm"
+      },
+      "colors": [
+        "groen"
+      ],
+      "materials": [
+        "mesh",
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-71",
+    "title": "Salontafel Industrieel",
+    "description": "Salontafel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Salontafel",
+    "price": 1259.78,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "87 cm",
+        "height": "37 cm"
+      },
+      "colors": [
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-72",
+    "title": "Desktop Pro 14",
+    "description": "Desktop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Desktop",
+    "price": 1161.55,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "16GB",
+        "storage": "512GB SSD"
+      },
+      "colors": [
+        "groen"
+      ],
+      "materials": [
+        "rubber",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-73",
+    "title": "Tafel Eiken",
+    "description": "Tafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Tafel",
+    "price": 220.4,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "204 cm",
+        "width": "105 cm",
+        "height": "75 cm"
+      },
+      "materials": [
+        "rubber",
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-74",
+    "title": "Salontafel Eiken",
+    "description": "Salontafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Salontafel",
+    "price": 208.44,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "74 cm",
+        "height": "48 cm"
+      },
+      "colors": [
+        "zwart"
+      ],
+      "materials": [
+        "katoen",
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-75",
+    "title": "Laptop Air 14",
+    "description": "Laptop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Laptop",
+    "price": 1157.17,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "16GB",
+        "storage": "256GB SSD"
+      },
+      "colors": [
+        "grijs"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-76",
+    "title": "Salontafel Industrieel",
+    "description": "Salontafel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Salontafel",
+    "price": 1360.47,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "82 cm",
+        "height": "42 cm"
+      },
+      "colors": [
+        "grijs"
+      ],
+      "materials": [
+        "leer",
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-77",
+    "title": "Monitor 24 inch VA",
+    "description": "Monitor van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Monitor",
+    "price": 971.14,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "TN"
+      },
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-78",
+    "title": "Laptop Plus 15",
+    "description": "Laptop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Laptop",
+    "price": 2123.31,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 3050"
+      }
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-79",
+    "title": "Schoenen Classic",
+    "description": "Schoenen van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Schoenen",
+    "price": 40.02,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "blauw"
+      ],
+      "materials": [
+        "metaal",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-80",
+    "title": "Salontafel Hout",
+    "description": "Salontafel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Salontafel",
+    "price": 254.53,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "103 cm",
+        "height": "35 cm"
+      },
+      "colors": [
+        "zwart"
+      ],
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-81",
+    "title": "Broek Basic",
+    "description": "Broek van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Broek",
+    "price": 168.6,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "eiken",
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-82",
+    "title": "Monitor 24 inch VA",
+    "description": "Monitor van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Monitor",
+    "price": 504.49,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-83",
+    "title": "Desktop Plus 16",
+    "description": "Desktop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Desktop",
+    "price": 775.64,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "32GB",
+        "storage": "512GB SSD",
+        "gpu": "RX 6600"
+      },
+      "colors": [
+        "wit"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-84",
+    "title": "Laptop Air 15",
+    "description": "Laptop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Laptop",
+    "price": 853.25,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "32GB",
+        "storage": "1TB SSD"
+      },
+      "colors": [
+        "blauw",
+        "groen"
+      ],
+      "materials": [
+        "rubber",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-85",
+    "title": "Monitor 32 inch VA",
+    "description": "Monitor van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Monitor",
+    "price": 2472.33,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "rood",
+        "zwart"
+      ],
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-86",
+    "title": "Schoenen Slim",
+    "description": "Schoenen van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Schoenen",
+    "price": 204.6,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-87",
+    "title": "Laptop Air 15",
+    "description": "Laptop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Laptop",
+    "price": 1554.21,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "32GB",
+        "storage": "256GB SSD",
+        "gpu": "RX 6600"
+      },
+      "colors": [
+        "wit",
+        "blauw"
+      ],
+      "materials": [
+        "leer",
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-88",
+    "title": "Desktop Air 14",
+    "description": "Desktop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Desktop",
+    "price": 2218.25,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 3050"
+      },
+      "materials": [
+        "katoen",
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-89",
+    "title": "Tafel Scandinavisch",
+    "description": "Tafel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Tafel",
+    "price": 194.47,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "168 cm",
+        "width": "76 cm",
+        "height": "143 cm"
+      },
+      "materials": [
+        "polyester",
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-90",
+    "title": "Shirt Slim",
+    "description": "Shirt van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Shirt",
+    "price": 101.53,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-91",
+    "title": "Monitor 24 inch VA",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 1100.27,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "IPS"
+      },
+      "colors": [
+        "rood",
+        "natuurlijk"
+      ],
+      "materials": [
+        "metaal",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-92",
+    "title": "Bureau Industrieel",
+    "description": "Bureau van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Bureau",
+    "price": 1253.53,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "195 cm",
+        "width": "52 cm",
+        "height": "216 cm"
+      },
+      "colors": [
+        "zwart",
+        "rood"
+      ],
+      "materials": [
+        "rubber",
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-93",
+    "title": "Tafel Eiken",
+    "description": "Tafel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Tafel",
+    "price": 586.05,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "204 cm",
+        "width": "64 cm",
+        "height": "212 cm"
+      },
+      "colors": [
+        "groen",
+        "zwart"
+      ],
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-94",
+    "title": "Salontafel Scandinavisch",
+    "description": "Salontafel van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Salontafel",
+    "price": 1344.42,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "79 cm",
+        "height": "40 cm"
+      },
+      "colors": [
+        "grijs",
+        "groen"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-95",
+    "title": "Shirt Basic",
+    "description": "Shirt van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Shirt",
+    "price": 45.76,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-96",
+    "title": "Stoel Decora",
+    "description": "Stoel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Stoel",
+    "price": 1022.22,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {}
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-97",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 616.49,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "rood",
+        "groen"
+      ],
+      "materials": [
+        "mesh",
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-98",
+    "title": "Kast Scandinavisch",
+    "description": "Kast van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Kast",
+    "price": 1214.45,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "146 cm",
+        "width": "41 cm",
+        "height": "109 cm"
+      }
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-99",
+    "title": "Monitor 24 inch IPS",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 1440.65,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "blauw",
+        "zwart"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-100",
+    "title": "Monitor 27 inch VA",
+    "description": "Monitor van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Monitor",
+    "price": 1724.17,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "TN"
+      }
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-101",
+    "title": "Laptop Plus 15",
+    "description": "Laptop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Laptop",
+    "price": 513.72,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "32GB",
+        "storage": "1TB SSD",
+        "gpu": "RX 6600"
+      },
+      "colors": [
+        "natuurlijk",
+        "zwart"
+      ],
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-102",
+    "title": "Monitor 24 inch IPS",
+    "description": "Monitor van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Monitor",
+    "price": 542.03,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "IPS"
+      },
+      "materials": [
+        "eiken",
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-103",
+    "title": "Stoel Decora",
+    "description": "Stoel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Stoel",
+    "price": 417.81,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "leer",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-104",
+    "title": "Laptop Plus 16",
+    "description": "Laptop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Laptop",
+    "price": 382.79,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 3050"
+      },
+      "materials": [
+        "eiken",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-105",
+    "title": "Kast Eiken",
+    "description": "Kast van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Kast",
+    "price": 1415.63,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "89 cm",
+        "width": "56 cm",
+        "height": "121 cm"
+      },
+      "colors": [
+        "rood"
+      ],
+      "materials": [
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-106",
+    "title": "Shirt Classic",
+    "description": "Shirt van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Shirt",
+    "price": 50.87,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        "rood",
+        "wit"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-107",
+    "title": "Salontafel Scandinavisch",
+    "description": "Salontafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Salontafel",
+    "price": 1339.31,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "64 cm",
+        "height": "44 cm"
+      }
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-108",
+    "title": "Monitor 32 inch VA",
+    "description": "Monitor van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Monitor",
+    "price": 2130.12,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "materials": [
+        "eiken",
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-109",
+    "title": "Desktop X 15",
+    "description": "Desktop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Desktop",
+    "price": 777.41,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "8GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 4050"
+      }
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-110",
+    "title": "Broek Classic",
+    "description": "Broek van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Broek",
+    "price": 26.84,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-111",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Monitor",
+    "price": 347.43,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "IPS"
+      }
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-112",
+    "title": "Salontafel Hout",
+    "description": "Salontafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Salontafel",
+    "price": 468.41,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "109 cm",
+        "height": "40 cm"
+      },
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-113",
+    "title": "Desktop Air 16",
+    "description": "Desktop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Desktop",
+    "price": 346.42,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "32GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "materials": [
+        "polyester",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-114",
+    "title": "Stoel Wood&Steel",
+    "description": "Stoel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Stoel",
+    "price": 1054.28,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "zwart",
+        "grijs"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-115",
+    "title": "Stoel NordicHome",
+    "description": "Stoel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Stoel",
+    "price": 872.82,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "natuurlijk",
+        "zwart"
+      ],
+      "materials": [
+        "leer",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-116",
+    "title": "Laptop Air 15",
+    "description": "Laptop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Laptop",
+    "price": 1426.14,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-117",
+    "title": "Stoel NordicHome",
+    "description": "Stoel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Stoel",
+    "price": 323.83,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-118",
+    "title": "Salontafel Industrieel",
+    "description": "Salontafel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Salontafel",
+    "price": 990.76,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "84 cm",
+        "height": "47 cm"
+      },
+      "colors": [
+        "rood",
+        "blauw"
+      ],
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-119",
+    "title": "Bureau Scandinavisch",
+    "description": "Bureau van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Bureau",
+    "price": 486.3,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "160 cm",
+        "width": "71 cm",
+        "height": "124 cm"
+      },
+      "colors": [
+        "rood",
+        "wit"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-120",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Monitor",
+    "price": 1165.33,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "TN"
+      },
+      "materials": [
+        "leer",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-121",
+    "title": "Salontafel Scandinavisch",
+    "description": "Salontafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Salontafel",
+    "price": 1205.94,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "91 cm",
+        "height": "34 cm"
+      },
+      "colors": [
+        "groen",
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-122",
+    "title": "Stoel Atelier",
+    "description": "Stoel van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Stoel",
+    "price": 730.98,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-123",
+    "title": "Shirt Slim",
+    "description": "Shirt van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Shirt",
+    "price": 54.65,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "zwart",
+        "blauw"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-124",
+    "title": "Monitor 27 inch VA",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 2286.71,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "zwart"
+      ],
+      "materials": [
+        "rubber",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-125",
+    "title": "Desktop Air 16",
+    "description": "Desktop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Desktop",
+    "price": 1133.1,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "16GB",
+        "storage": "512GB SSD",
+        "gpu": "RX 6600"
+      },
+      "colors": [
+        "natuurlijk",
+        "grijs"
+      ],
+      "materials": [
+        "hout",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-126",
+    "title": "Desktop Air 14",
+    "description": "Desktop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Desktop",
+    "price": 1746.94,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "wit",
+        "zwart"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-127",
+    "title": "Schoenen Basic",
+    "description": "Schoenen van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Schoenen",
+    "price": 267.9,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {}
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-128",
+    "title": "Desktop Plus 16",
+    "description": "Desktop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Desktop",
+    "price": 2131.23,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 3050"
+      }
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-129",
+    "title": "Bureau Eiken",
+    "description": "Bureau van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Bureau",
+    "price": 69.31,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "145 cm",
+        "width": "71 cm",
+        "height": "120 cm"
+      },
+      "colors": [
+        "blauw"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-130",
+    "title": "Stoel Decora",
+    "description": "Stoel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Stoel",
+    "price": 1478.56,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "metaal",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-131",
+    "title": "Desktop Plus 15",
+    "description": "Desktop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Desktop",
+    "price": 2220.24,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "8GB",
+        "storage": "1TB SSD",
+        "gpu": "RX 6600"
+      },
+      "materials": [
+        "rubber",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-132",
+    "title": "Stoel Interieur Haven",
+    "description": "Stoel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Stoel",
+    "price": 1313.47,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "katoen",
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-133",
+    "title": "Tafel Eiken",
+    "description": "Tafel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Tafel",
+    "price": 752.86,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "150 cm",
+        "width": "78 cm",
+        "height": "190 cm"
+      },
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-134",
+    "title": "Broek Basic",
+    "description": "Broek van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Broek",
+    "price": 293.09,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-135",
+    "title": "Schoenen Classic",
+    "description": "Schoenen van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Schoenen",
+    "price": 42.17,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        "zwart",
+        "natuurlijk"
+      ],
+      "materials": [
+        "hout",
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-136",
+    "title": "Kast Eiken",
+    "description": "Kast van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Kast",
+    "price": 840.73,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "107 cm",
+        "width": "89 cm",
+        "height": "195 cm"
+      },
+      "materials": [
+        "rubber",
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-137",
+    "title": "Monitor 27 inch IPS",
+    "description": "Monitor van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Monitor",
+    "price": 2416.3,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "IPS"
+      },
+      "colors": [
+        "zwart",
+        "wit"
+      ],
+      "materials": [
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-138",
+    "title": "Schoenen Slim",
+    "description": "Schoenen van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Schoenen",
+    "price": 72.99,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "zwart"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-139",
+    "title": "Bureau Hout",
+    "description": "Bureau van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Bureau",
+    "price": 673.54,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "87 cm",
+        "width": "84 cm",
+        "height": "117 cm"
+      },
+      "colors": [
+        "natuurlijk",
+        "grijs"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-140",
+    "title": "Shirt Basic",
+    "description": "Shirt van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Shirt",
+    "price": 173.26,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-141",
+    "title": "Laptop Air 16",
+    "description": "Laptop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Laptop",
+    "price": 1079.12,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "natuurlijk",
+        "groen"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-142",
+    "title": "Bureau Hout",
+    "description": "Bureau van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Bureau",
+    "price": 1083.85,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "157 cm",
+        "width": "83 cm",
+        "height": "208 cm"
+      },
+      "colors": [
+        "wit",
+        "natuurlijk"
+      ],
+      "materials": [
+        "mesh",
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-143",
+    "title": "Laptop X 15",
+    "description": "Laptop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Laptop",
+    "price": 1451.73,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "16GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "grijs",
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-144",
+    "title": "Bureau Scandinavisch",
+    "description": "Bureau van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Bureau",
+    "price": 515.13,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "118 cm",
+        "width": "94 cm",
+        "height": "128 cm"
+      },
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "polyester",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-145",
+    "title": "Stoel Wood&Steel",
+    "description": "Stoel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Stoel",
+    "price": 652.06,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "polyester",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-146",
+    "title": "Desktop Air 16",
+    "description": "Desktop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Desktop",
+    "price": 2316.64,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "16GB",
+        "storage": "1TB SSD"
+      },
+      "colors": [
+        "natuurlijk"
+      ],
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-147",
+    "title": "Tafel Eiken",
+    "description": "Tafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Tafel",
+    "price": 1477.64,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "154 cm",
+        "width": "67 cm",
+        "height": "64 cm"
+      },
+      "colors": [
+        "rood",
+        "groen"
+      ],
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-148",
+    "title": "Bureau Hout",
+    "description": "Bureau van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Bureau",
+    "price": 85.58,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "210 cm",
+        "width": "109 cm",
+        "height": "93 cm"
+      },
+      "colors": [
+        "grijs"
+      ],
+      "materials": [
+        "eiken",
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-149",
+    "title": "Shirt Basic",
+    "description": "Shirt van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Shirt",
+    "price": 39.95,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        "grijs"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-150",
+    "title": "Desktop Pro 15",
+    "description": "Desktop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Desktop",
+    "price": 636.96,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "32GB",
+        "storage": "512GB SSD",
+        "gpu": "RX 6600"
+      },
+      "colors": [
+        "grijs"
+      ],
+      "materials": [
+        "mesh",
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-151",
+    "title": "Shirt Runner",
+    "description": "Shirt van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Shirt",
+    "price": 285.29,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "groen",
+        "blauw"
+      ],
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-152",
+    "title": "Stoel Atelier",
+    "description": "Stoel van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Stoel",
+    "price": 1478.64,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-153",
+    "title": "Broek Classic",
+    "description": "Broek van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Broek",
+    "price": 262.32,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "natuurlijk"
+      ],
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-154",
+    "title": "Broek Runner",
+    "description": "Broek van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Broek",
+    "price": 50.72,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-155",
+    "title": "Desktop Plus 14",
+    "description": "Desktop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Desktop",
+    "price": 656.07,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "8GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "blauw",
+        "zwart"
+      ],
+      "materials": [
+        "katoen",
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-156",
+    "title": "Stoel Interieur Haven",
+    "description": "Stoel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Stoel",
+    "price": 804.03,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "blauw"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-157",
+    "title": "Monitor 27 inch IPS",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 811.3,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "zwart"
+      ],
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-158",
+    "title": "Bureau Scandinavisch",
+    "description": "Bureau van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Bureau",
+    "price": 862.4,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "126 cm",
+        "width": "88 cm",
+        "height": "211 cm"
+      }
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-159",
+    "title": "Laptop X 14",
+    "description": "Laptop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Laptop",
+    "price": 2343.62,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "32GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 4050"
+      }
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-160",
+    "title": "Shirt Runner",
+    "description": "Shirt van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Shirt",
+    "price": 135.44,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "grijs",
+        "zwart"
+      ],
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-161",
+    "title": "Monitor 27 inch VA",
+    "description": "Monitor van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Monitor",
+    "price": 474.33,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "groen",
+        "blauw"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-162",
+    "title": "Desktop Plus 16",
+    "description": "Desktop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Desktop",
+    "price": 923.53,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "16GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "wit",
+        "grijs"
+      ],
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-163",
+    "title": "Tafel Scandinavisch",
+    "description": "Tafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Tafel",
+    "price": 1338.74,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "210 cm",
+        "width": "59 cm",
+        "height": "150 cm"
+      },
+      "colors": [
+        "natuurlijk"
+      ],
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-164",
+    "title": "Salontafel Scandinavisch",
+    "description": "Salontafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Salontafel",
+    "price": 144.7,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "109 cm",
+        "height": "43 cm"
+      },
+      "colors": [
+        "natuurlijk",
+        "blauw"
+      ],
+      "materials": [
+        "polyester",
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-165",
+    "title": "Salontafel Industrieel",
+    "description": "Salontafel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Salontafel",
+    "price": 552.2,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "106 cm",
+        "height": "31 cm"
+      },
+      "colors": [
+        "grijs"
+      ],
+      "materials": [
+        "mesh",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-166",
+    "title": "Stoel Interieur Haven",
+    "description": "Stoel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Stoel",
+    "price": 1423.45,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-167",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Monitor",
+    "price": 1294.45,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "VA"
+      },
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-168",
+    "title": "Desktop Air 14",
+    "description": "Desktop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Desktop",
+    "price": 1068.86,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "16GB",
+        "storage": "256GB SSD"
+      },
+      "colors": [
+        "rood",
+        "wit"
+      ],
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-169",
+    "title": "Tafel Scandinavisch",
+    "description": "Tafel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Tafel",
+    "price": 333.06,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "180 cm",
+        "width": "94 cm",
+        "height": "131 cm"
+      },
+      "materials": [
+        "polyester",
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-170",
+    "title": "Salontafel Scandinavisch",
+    "description": "Salontafel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Salontafel",
+    "price": 1137.05,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "68 cm",
+        "height": "35 cm"
+      },
+      "colors": [
+        "groen",
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-171",
+    "title": "Schoenen Classic",
+    "description": "Schoenen van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Schoenen",
+    "price": 109.13,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "materials": [
+        "mesh",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-172",
+    "title": "Desktop Plus 14",
+    "description": "Desktop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Desktop",
+    "price": 498.03,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "8GB",
+        "storage": "512GB SSD"
+      },
+      "colors": [
+        "zwart"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-173",
+    "title": "Tafel Scandinavisch",
+    "description": "Tafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Tafel",
+    "price": 68.83,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "213 cm",
+        "width": "81 cm",
+        "height": "83 cm"
+      },
+      "colors": [
+        "rood",
+        "blauw"
+      ],
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-174",
+    "title": "Monitor 24 inch IPS",
+    "description": "Monitor van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Monitor",
+    "price": 1804.71,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "wit",
+        "grijs"
+      ],
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-175",
+    "title": "Laptop Pro 14",
+    "description": "Laptop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Laptop",
+    "price": 2479.57,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "wit",
+        "grijs"
+      ],
+      "materials": [
+        "hout",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-176",
+    "title": "Laptop Pro 14",
+    "description": "Laptop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Laptop",
+    "price": 1564.0,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "32GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 3050"
+      }
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-177",
+    "title": "Monitor 24 inch VA",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 1818.73,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "IPS"
+      },
+      "colors": [
+        "rood",
+        "groen"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-178",
+    "title": "Desktop X 15",
+    "description": "Desktop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Desktop",
+    "price": 2392.96,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "32GB",
+        "storage": "1TB SSD"
+      },
+      "colors": [
+        "zwart",
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-179",
+    "title": "Laptop Pro 14",
+    "description": "Laptop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Laptop",
+    "price": 2175.99,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "16GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "polyester",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-180",
+    "title": "Laptop Air 16",
+    "description": "Laptop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Laptop",
+    "price": 612.0,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "32GB",
+        "storage": "512GB SSD",
+        "gpu": "RX 6600"
+      }
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-181",
+    "title": "Shirt Runner",
+    "description": "Shirt van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Shirt",
+    "price": 157.5,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "grijs"
+      ],
+      "materials": [
+        "metaal",
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-182",
+    "title": "Desktop Plus 16",
+    "description": "Desktop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Desktop",
+    "price": 1410.51,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "16GB",
+        "storage": "512GB SSD"
+      },
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "leer",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-183",
+    "title": "Stoel CasaNova",
+    "description": "Stoel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Stoel",
+    "price": 1243.2,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "grijs"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-184",
+    "title": "Monitor 32 inch VA",
+    "description": "Monitor van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Monitor",
+    "price": 1695.06,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "natuurlijk",
+        "blauw"
+      ],
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-185",
+    "title": "Tafel Industrieel",
+    "description": "Tafel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Tafel",
+    "price": 808.97,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "129 cm",
+        "width": "114 cm",
+        "height": "148 cm"
+      },
+      "colors": [
+        "zwart"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-186",
+    "title": "Desktop Air 14",
+    "description": "Desktop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Desktop",
+    "price": 1042.81,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "32GB",
+        "storage": "256GB SSD"
+      },
+      "colors": [
+        "blauw",
+        "rood"
+      ],
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-187",
+    "title": "Desktop Air 15",
+    "description": "Desktop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Desktop",
+    "price": 2279.19,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "blauw",
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-188",
+    "title": "Kast Scandinavisch",
+    "description": "Kast van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Kast",
+    "price": 1401.95,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "181 cm",
+        "width": "116 cm",
+        "height": "108 cm"
+      },
+      "materials": [
+        "leer",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-189",
+    "title": "Stoel NordicHome",
+    "description": "Stoel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Stoel",
+    "price": 545.46,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "rood",
+        "grijs"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-190",
+    "title": "Bureau Eiken",
+    "description": "Bureau van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Bureau",
+    "price": 724.18,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "146 cm",
+        "width": "97 cm",
+        "height": "136 cm"
+      },
+      "colors": [
+        "natuurlijk",
+        "rood"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-191",
+    "title": "Bureau Scandinavisch",
+    "description": "Bureau van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Bureau",
+    "price": 1035.32,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "150 cm",
+        "width": "56 cm",
+        "height": "48 cm"
+      },
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-192",
+    "title": "Laptop Pro 16",
+    "description": "Laptop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Laptop",
+    "price": 1908.09,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "8GB",
+        "storage": "1TB SSD"
+      },
+      "colors": [
+        "wit"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-193",
+    "title": "Salontafel Eiken",
+    "description": "Salontafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Salontafel",
+    "price": 277.75,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "96 cm",
+        "height": "43 cm"
+      }
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-194",
+    "title": "Monitor 32 inch VA",
+    "description": "Monitor van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Monitor",
+    "price": 2101.85,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "blauw",
+        "natuurlijk"
+      ],
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-195",
+    "title": "Monitor 27 inch IPS",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 2044.32,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "wit",
+        "natuurlijk"
+      ],
+      "materials": [
+        "hout",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-196",
+    "title": "Shirt Slim",
+    "description": "Shirt van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Shirt",
+    "price": 254.72,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {}
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-197",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Monitor",
+    "price": 1020.08,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "TN"
+      }
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-198",
+    "title": "Tafel Scandinavisch",
+    "description": "Tafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Tafel",
+    "price": 757.61,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "99 cm",
+        "width": "47 cm",
+        "height": "81 cm"
+      }
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-199",
+    "title": "Bureau Eiken",
+    "description": "Bureau van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Bureau",
+    "price": 1051.44,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "176 cm",
+        "width": "60 cm",
+        "height": "82 cm"
+      },
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-200",
+    "title": "Laptop Air 16",
+    "description": "Laptop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Laptop",
+    "price": 677.85,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "8GB",
+        "storage": "512GB SSD"
+      },
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-201",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Monitor",
+    "price": 1802.82,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "IPS"
+      },
+      "colors": [
+        "blauw",
+        "wit"
+      ],
+      "materials": [
+        "eiken",
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-202",
+    "title": "Broek Basic",
+    "description": "Broek van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Broek",
+    "price": 88.57,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-203",
+    "title": "Desktop Pro 16",
+    "description": "Desktop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Desktop",
+    "price": 2295.0,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "16GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "zwart"
+      ],
+      "materials": [
+        "metaal",
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-204",
+    "title": "Bureau Eiken",
+    "description": "Bureau van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Bureau",
+    "price": 1267.21,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "171 cm",
+        "width": "107 cm",
+        "height": "115 cm"
+      },
+      "materials": [
+        "katoen",
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-205",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Monitor",
+    "price": 502.58,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "grijs"
+      ],
+      "materials": [
+        "katoen",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-206",
+    "title": "Stoel Wood&Steel",
+    "description": "Stoel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Stoel",
+    "price": 1197.89,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-207",
+    "title": "Kast Scandinavisch",
+    "description": "Kast van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Kast",
+    "price": 1104.46,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "143 cm",
+        "width": "87 cm",
+        "height": "214 cm"
+      }
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-208",
+    "title": "Tafel Industrieel",
+    "description": "Tafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Tafel",
+    "price": 145.2,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "212 cm",
+        "width": "69 cm",
+        "height": "63 cm"
+      },
+      "colors": [
+        "zwart",
+        "blauw"
+      ],
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-209",
+    "title": "Laptop X 15",
+    "description": "Laptop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Laptop",
+    "price": 1506.36,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "8GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "zwart",
+        "blauw"
+      ],
+      "materials": [
+        "eiken",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-210",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Monitor",
+    "price": 1698.84,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "zwart",
+        "grijs"
+      ],
+      "materials": [
+        "hout",
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-211",
+    "title": "Bureau Eiken",
+    "description": "Bureau van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Bureau",
+    "price": 424.4,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "103 cm",
+        "width": "83 cm",
+        "height": "45 cm"
+      },
+      "colors": [
+        "natuurlijk",
+        "rood"
+      ],
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-212",
+    "title": "Broek Classic",
+    "description": "Broek van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Broek",
+    "price": 144.8,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {}
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-213",
+    "title": "Broek Runner",
+    "description": "Broek van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Broek",
+    "price": 233.95,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "rood",
+        "natuurlijk"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-214",
+    "title": "Desktop Plus 15",
+    "description": "Desktop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Desktop",
+    "price": 1625.79,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "16GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "natuurlijk",
+        "groen"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-215",
+    "title": "Desktop Plus 16",
+    "description": "Desktop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Desktop",
+    "price": 2420.05,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "32GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "wit",
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-216",
+    "title": "Laptop Pro 14",
+    "description": "Laptop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Laptop",
+    "price": 2038.4,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "32GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "polyester",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-217",
+    "title": "Stoel Decora",
+    "description": "Stoel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Stoel",
+    "price": 1362.39,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {}
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-218",
+    "title": "Monitor 32 inch VA",
+    "description": "Monitor van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Monitor",
+    "price": 577.86,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "zwart"
+      ],
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-219",
+    "title": "Shirt Runner",
+    "description": "Shirt van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Shirt",
+    "price": 247.56,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        "wit",
+        "groen"
+      ],
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-220",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Monitor",
+    "price": 1906.5,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "rood"
+      ],
+      "materials": [
+        "eiken",
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-221",
+    "title": "Salontafel Eiken",
+    "description": "Salontafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Salontafel",
+    "price": 671.42,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "105 cm",
+        "height": "48 cm"
+      },
+      "colors": [
+        "blauw"
+      ],
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-222",
+    "title": "Desktop Pro 15",
+    "description": "Desktop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Desktop",
+    "price": 982.42,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "16GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-223",
+    "title": "Desktop Air 14",
+    "description": "Desktop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Desktop",
+    "price": 561.14,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "32GB",
+        "storage": "256GB SSD",
+        "gpu": "RX 6600"
+      },
+      "materials": [
+        "katoen",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-224",
+    "title": "Desktop Pro 14",
+    "description": "Desktop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Desktop",
+    "price": 1773.22,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "32GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "blauw",
+        "rood"
+      ],
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-225",
+    "title": "Shirt Slim",
+    "description": "Shirt van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Shirt",
+    "price": 272.66,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-226",
+    "title": "Stoel Atelier",
+    "description": "Stoel van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Stoel",
+    "price": 1409.52,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "zwart",
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-227",
+    "title": "Shirt Classic",
+    "description": "Shirt van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Shirt",
+    "price": 257.06,
+    "image_url": null,
+    "tags": [
+      "shirt",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "blauw"
+      ],
+      "materials": [
+        "leer",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-228",
+    "title": "Salontafel Scandinavisch",
+    "description": "Salontafel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Salontafel",
+    "price": 205.45,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "91 cm",
+        "height": "44 cm"
+      },
+      "colors": [
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-229",
+    "title": "Salontafel Hout",
+    "description": "Salontafel van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Salontafel",
+    "price": 1404.35,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "104 cm",
+        "height": "31 cm"
+      },
+      "colors": [
+        "blauw",
+        "rood"
+      ],
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-230",
+    "title": "Bureau Eiken",
+    "description": "Bureau van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Bureau",
+    "price": 938.74,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "85 cm",
+        "width": "115 cm",
+        "height": "196 cm"
+      },
+      "colors": [
+        "natuurlijk"
+      ],
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-231",
+    "title": "Broek Runner",
+    "description": "Broek van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Broek",
+    "price": 192.41,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "blauw",
+        "grijs"
+      ],
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-232",
+    "title": "Monitor 27 inch VA",
+    "description": "Monitor van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Monitor",
+    "price": 1569.77,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "grijs",
+        "blauw"
+      ],
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-233",
+    "title": "Desktop Plus 14",
+    "description": "Desktop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Desktop",
+    "price": 1344.15,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "32GB",
+        "storage": "256GB SSD"
+      },
+      "colors": [
+        "rood",
+        "zwart"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-234",
+    "title": "Broek Runner",
+    "description": "Broek van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Broek",
+    "price": 293.15,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "grijs"
+      ],
+      "materials": [
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-235",
+    "title": "Schoenen Slim",
+    "description": "Schoenen van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Schoenen",
+    "price": 283.56,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "wit"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-236",
+    "title": "Desktop Pro 16",
+    "description": "Desktop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Desktop",
+    "price": 553.93,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "8GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "natuurlijk"
+      ],
+      "materials": [
+        "hout",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-237",
+    "title": "Monitor 32 inch VA",
+    "description": "Monitor van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Monitor",
+    "price": 1562.32,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "blauw"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-238",
+    "title": "Stoel Decora",
+    "description": "Stoel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Stoel",
+    "price": 283.31,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "mesh",
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-239",
+    "title": "Bureau Hout",
+    "description": "Bureau van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Bureau",
+    "price": 319.15,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "159 cm",
+        "width": "94 cm",
+        "height": "89 cm"
+      },
+      "colors": [
+        "natuurlijk"
+      ],
+      "materials": [
+        "eiken",
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-240",
+    "title": "Monitor 27 inch IPS",
+    "description": "Monitor van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Monitor",
+    "price": 1642.38,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "grijs",
+        "rood"
+      ],
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-241",
+    "title": "Desktop Air 16",
+    "description": "Desktop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Desktop",
+    "price": 1064.92,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "16GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "rood",
+        "natuurlijk"
+      ],
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-242",
+    "title": "Kast Eiken",
+    "description": "Kast van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Kast",
+    "price": 1011.93,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "204 cm",
+        "width": "66 cm",
+        "height": "102 cm"
+      },
+      "materials": [
+        "metaal",
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-243",
+    "title": "Tafel Industrieel",
+    "description": "Tafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Tafel",
+    "price": 248.18,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "219 cm",
+        "width": "89 cm",
+        "height": "135 cm"
+      },
+      "colors": [
+        "blauw"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-244",
+    "title": "Desktop Plus 14",
+    "description": "Desktop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Desktop",
+    "price": 2050.7,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "16GB",
+        "storage": "512GB SSD"
+      },
+      "colors": [
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-245",
+    "title": "Kast Industrieel",
+    "description": "Kast van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Kast",
+    "price": 642.46,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "166 cm",
+        "width": "41 cm",
+        "height": "211 cm"
+      },
+      "colors": [
+        "zwart",
+        "grijs"
+      ],
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-246",
+    "title": "Stoel CasaNova",
+    "description": "Stoel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Stoel",
+    "price": 316.72,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-247",
+    "title": "Bureau Scandinavisch",
+    "description": "Bureau van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Bureau",
+    "price": 812.54,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "83 cm",
+        "width": "80 cm",
+        "height": "79 cm"
+      },
+      "colors": [
+        "grijs"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-248",
+    "title": "Broek Basic",
+    "description": "Broek van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Broek",
+    "price": 55.55,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "groen",
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-249",
+    "title": "Schoenen Basic",
+    "description": "Schoenen van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Schoenen",
+    "price": 240.44,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "grijs",
+        "natuurlijk"
+      ],
+      "materials": [
+        "hout",
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-250",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Monitor",
+    "price": 1488.3,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "blauw",
+        "groen"
+      ],
+      "materials": [
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-251",
+    "title": "Salontafel Industrieel",
+    "description": "Salontafel van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Salontafel",
+    "price": 603.51,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "63 cm",
+        "height": "40 cm"
+      },
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-252",
+    "title": "Schoenen Slim",
+    "description": "Schoenen van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Schoenen",
+    "price": 248.39,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "groen",
+        "rood"
+      ],
+      "materials": [
+        "katoen",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-253",
+    "title": "Laptop X 14",
+    "description": "Laptop van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Laptop",
+    "price": 1302.49,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "32GB",
+        "storage": "1TB SSD",
+        "gpu": "RX 6600"
+      },
+      "colors": [
+        "natuurlijk",
+        "wit"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-254",
+    "title": "Monitor 27 inch IPS",
+    "description": "Monitor van NanoWorks met hoogwaardige afwerking.",
+    "vendor": "NanoWorks",
+    "product_type": "Monitor",
+    "price": 421.74,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "nanoworks"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "wit",
+        "blauw"
+      ],
+      "materials": [
+        "katoen",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-255",
+    "title": "Bureau Eiken",
+    "description": "Bureau van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Bureau",
+    "price": 555.69,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "204 cm",
+        "width": "72 cm",
+        "height": "188 cm"
+      },
+      "colors": [
+        "zwart"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-256",
+    "title": "Monitor 32 inch VA",
+    "description": "Monitor van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Monitor",
+    "price": 1899.24,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "144hz",
+        "panel": "VA"
+      },
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-257",
+    "title": "Tafel Industrieel",
+    "description": "Tafel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Tafel",
+    "price": 303.8,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "194 cm",
+        "width": "98 cm",
+        "height": "156 cm"
+      },
+      "colors": [
+        "natuurlijk"
+      ],
+      "materials": [
+        "polyester",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-258",
+    "title": "Desktop Air 14",
+    "description": "Desktop van Gizmo met hoogwaardige afwerking.",
+    "vendor": "Gizmo",
+    "product_type": "Desktop",
+    "price": 1470.95,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "gizmo"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "32GB",
+        "storage": "512GB SSD"
+      },
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-259",
+    "title": "Tafel Hout",
+    "description": "Tafel van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Tafel",
+    "price": 697.56,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "103 cm",
+        "width": "55 cm",
+        "height": "75 cm"
+      },
+      "colors": [
+        "wit",
+        "blauw"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-260",
+    "title": "Desktop Plus 16",
+    "description": "Desktop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Desktop",
+    "price": 535.3,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "8GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "groen"
+      ],
+      "materials": [
+        "metaal",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-261",
+    "title": "Broek Slim",
+    "description": "Broek van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Broek",
+    "price": 52.68,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "wit",
+        "natuurlijk"
+      ],
+      "materials": [
+        "leer",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-262",
+    "title": "Stoel Atelier",
+    "description": "Stoel van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Stoel",
+    "price": 932.8,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "natuurlijk"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-263",
+    "title": "Bureau Hout",
+    "description": "Bureau van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Bureau",
+    "price": 143.14,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "179 cm",
+        "width": "90 cm",
+        "height": "67 cm"
+      },
+      "colors": [
+        "grijs"
+      ],
+      "materials": [
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-264",
+    "title": "Schoenen Basic",
+    "description": "Schoenen van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Schoenen",
+    "price": 51.84,
+    "image_url": null,
+    "tags": [
+      "schoenen",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-265",
+    "title": "Stoel Wood&Steel",
+    "description": "Stoel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Stoel",
+    "price": 1105.02,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "blauw"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-266",
+    "title": "Monitor 32 inch VA",
+    "description": "Monitor van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Monitor",
+    "price": 362.22,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "24 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "groen"
+      ],
+      "materials": [
+        "leer"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-267",
+    "title": "Broek Classic",
+    "description": "Broek van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Broek",
+    "price": 281.83,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "groen",
+        "wit"
+      ],
+      "materials": [
+        "rubber",
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-268",
+    "title": "Broek Classic",
+    "description": "Broek van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Broek",
+    "price": 43.47,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "natuurlijk"
+      ],
+      "materials": [
+        "eiken",
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-269",
+    "title": "Stoel Decora",
+    "description": "Stoel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Stoel",
+    "price": 1011.68,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-270",
+    "title": "Kast Hout",
+    "description": "Kast van CasaNova met hoogwaardige afwerking.",
+    "vendor": "CasaNova",
+    "product_type": "Kast",
+    "price": 1492.88,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "casanova"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "216 cm",
+        "width": "58 cm",
+        "height": "136 cm"
+      },
+      "colors": [
+        "rood",
+        "grijs"
+      ],
+      "materials": [
+        "eiken",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-271",
+    "title": "Bureau Eiken",
+    "description": "Bureau van Atelier met hoogwaardige afwerking.",
+    "vendor": "Atelier",
+    "product_type": "Bureau",
+    "price": 341.76,
+    "image_url": null,
+    "tags": [
+      "bureau",
+      "atelier"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "197 cm",
+        "width": "88 cm",
+        "height": "75 cm"
+      },
+      "materials": [
+        "rubber",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-272",
+    "title": "Desktop X 14",
+    "description": "Desktop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Desktop",
+    "price": 342.93,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "8GB",
+        "storage": "256GB SSD"
+      }
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-273",
+    "title": "Tafel Industrieel",
+    "description": "Tafel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Tafel",
+    "price": 980.17,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "135 cm",
+        "width": "85 cm",
+        "height": "64 cm"
+      },
+      "colors": [
+        "groen"
+      ],
+      "materials": [
+        "metaal",
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-274",
+    "title": "Broek Classic",
+    "description": "Broek van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Broek",
+    "price": 150.54,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        "blauw"
+      ],
+      "materials": [
+        "mesh",
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-275",
+    "title": "Kast Hout",
+    "description": "Kast van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Kast",
+    "price": 543.8,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "173 cm",
+        "width": "44 cm",
+        "height": "41 cm"
+      },
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-276",
+    "title": "Tafel Hout",
+    "description": "Tafel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Tafel",
+    "price": 640.28,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "149 cm",
+        "width": "83 cm",
+        "height": "211 cm"
+      },
+      "colors": [
+        "blauw",
+        "grijs"
+      ],
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-277",
+    "title": "Broek Slim",
+    "description": "Broek van Moda met hoogwaardige afwerking.",
+    "vendor": "Moda",
+    "product_type": "Broek",
+    "price": 119.31,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "moda"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "hout",
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-278",
+    "title": "Monitor 24 inch IPS",
+    "description": "Monitor van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Monitor",
+    "price": 1756.88,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "32 inch"
+      },
+      "specs": {
+        "refresh": "75hz",
+        "panel": "TN"
+      }
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-279",
+    "title": "Monitor 32 inch IPS",
+    "description": "Monitor van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Monitor",
+    "price": 1369.85,
+    "image_url": null,
+    "tags": [
+      "monitor",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "size": "27 inch"
+      },
+      "specs": {
+        "refresh": "60hz",
+        "panel": "TN"
+      },
+      "colors": [
+        "grijs"
+      ],
+      "materials": [
+        "mesh"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-280",
+    "title": "Salontafel Hout",
+    "description": "Salontafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Salontafel",
+    "price": 1290.26,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "73 cm",
+        "height": "36 cm"
+      },
+      "colors": [
+        "grijs"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-281",
+    "title": "Laptop X 16",
+    "description": "Laptop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Laptop",
+    "price": 1537.53,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "8GB",
+        "storage": "1TB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "rood"
+      ],
+      "materials": [
+        "metaal",
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-282",
+    "title": "Broek Classic",
+    "description": "Broek van UrbanFeet met hoogwaardige afwerking.",
+    "vendor": "UrbanFeet",
+    "product_type": "Broek",
+    "price": 257.4,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "urbanfeet"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "blauw",
+        "grijs"
+      ],
+      "materials": [
+        "eiken",
+        "katoen"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-283",
+    "title": "Tafel Scandinavisch",
+    "description": "Tafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Tafel",
+    "price": 141.38,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "161 cm",
+        "width": "86 cm",
+        "height": "214 cm"
+      },
+      "colors": [
+        "groen",
+        "grijs"
+      ],
+      "materials": [
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-284",
+    "title": "Broek Slim",
+    "description": "Broek van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Broek",
+    "price": 197.4,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "blauw",
+        "groen"
+      ],
+      "materials": [
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-285",
+    "title": "Salontafel Hout",
+    "description": "Salontafel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Salontafel",
+    "price": 612.85,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "60 cm",
+        "height": "31 cm"
+      },
+      "colors": [
+        "groen"
+      ],
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-286",
+    "title": "Laptop X 15",
+    "description": "Laptop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Laptop",
+    "price": 2305.01,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "32GB",
+        "storage": "512GB SSD",
+        "gpu": "RTX 4050"
+      },
+      "colors": [
+        "wit",
+        "rood"
+      ],
+      "materials": [
+        "polyester",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-287",
+    "title": "Laptop Plus 15",
+    "description": "Laptop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Laptop",
+    "price": 1489.59,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 7",
+        "ram": "32GB",
+        "storage": "512GB SSD"
+      }
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-288",
+    "title": "Desktop Pro 14",
+    "description": "Desktop van MegaTech met hoogwaardige afwerking.",
+    "vendor": "MegaTech",
+    "product_type": "Desktop",
+    "price": 811.39,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "megatech"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i5",
+        "ram": "16GB",
+        "storage": "512GB SSD"
+      },
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "fashion-hq",
+    "shopify_id": "gen-fashion-hq-289",
+    "title": "Broek Runner",
+    "description": "Broek van BlueDenim met hoogwaardige afwerking.",
+    "vendor": "BlueDenim",
+    "product_type": "Broek",
+    "price": 276.24,
+    "image_url": null,
+    "tags": [
+      "broek",
+      "bluedenim"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "wit",
+        "natuurlijk"
+      ],
+      "materials": [
+        "katoen",
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-290",
+    "title": "Desktop Pro 14",
+    "description": "Desktop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Desktop",
+    "price": 1996.02,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "AMD Ryzen 5",
+        "ram": "16GB",
+        "storage": "256GB SSD",
+        "gpu": "RTX 3050"
+      },
+      "colors": [
+        "blauw"
+      ],
+      "materials": [
+        "metaal",
+        "polyester"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-291",
+    "title": "Tafel Hout",
+    "description": "Tafel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Tafel",
+    "price": 445.19,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "131 cm",
+        "width": "49 cm",
+        "height": "162 cm"
+      },
+      "colors": [
+        "rood"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-292",
+    "title": "Tafel Scandinavisch",
+    "description": "Tafel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Tafel",
+    "price": 138.74,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "191 cm",
+        "width": "41 cm",
+        "height": "192 cm"
+      },
+      "colors": [
+        "wit"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-293",
+    "title": "Salontafel Scandinavisch",
+    "description": "Salontafel van Decora met hoogwaardige afwerking.",
+    "vendor": "Decora",
+    "product_type": "Salontafel",
+    "price": 1059.48,
+    "image_url": null,
+    "tags": [
+      "salontafel",
+      "decora"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "diameter": "93 cm",
+        "height": "33 cm"
+      }
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-294",
+    "title": "Kast Industrieel",
+    "description": "Kast van Interieur Haven met hoogwaardige afwerking.",
+    "vendor": "Interieur Haven",
+    "product_type": "Kast",
+    "price": 990.56,
+    "image_url": null,
+    "tags": [
+      "kast",
+      "interieur haven"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "118 cm",
+        "width": "75 cm",
+        "height": "140 cm"
+      },
+      "colors": [
+        "rood"
+      ],
+      "materials": [
+        "rubber"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-295",
+    "title": "Laptop X 14",
+    "description": "Laptop van BrandX met hoogwaardige afwerking.",
+    "vendor": "BrandX",
+    "product_type": "Laptop",
+    "price": 2067.85,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "brandx"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "32GB",
+        "storage": "512GB SSD"
+      },
+      "colors": [
+        "zwart",
+        "wit"
+      ],
+      "materials": [
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "gen-tech-hub-296",
+    "title": "Desktop Plus 16",
+    "description": "Desktop van BrandY met hoogwaardige afwerking.",
+    "vendor": "BrandY",
+    "product_type": "Desktop",
+    "price": 1787.95,
+    "image_url": null,
+    "tags": [
+      "desktop",
+      "brandy"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "32GB",
+        "storage": "512GB SSD",
+        "gpu": "RX 6600"
+      }
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-297",
+    "title": "Tafel Scandinavisch",
+    "description": "Tafel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Tafel",
+    "price": 360.74,
+    "image_url": null,
+    "tags": [
+      "tafel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {
+        "length": "163 cm",
+        "width": "107 cm",
+        "height": "130 cm"
+      },
+      "colors": [
+        "zwart",
+        "rood"
+      ],
+      "materials": [
+        "metaal"
+      ]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "gen-home-shop-298",
+    "title": "Stoel NordicHome",
+    "description": "Stoel van NordicHome met hoogwaardige afwerking.",
+    "vendor": "NordicHome",
+    "product_type": "Stoel",
+    "price": 1487.94,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "nordichome"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "materials": [
+        "eiken"
+      ]
+    }
+  },
+  {
+    "store_id": "gadget-store",
+    "shopify_id": "gen-gadget-store-299",
+    "title": "Laptop Plus 15",
+    "description": "Laptop van Electra met hoogwaardige afwerking.",
+    "vendor": "Electra",
+    "product_type": "Laptop",
+    "price": 966.21,
+    "image_url": null,
+    "tags": [
+      "laptop",
+      "electra"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "specs": {
+        "cpu": "Intel i7",
+        "ram": "32GB",
+        "storage": "1TB SSD"
+      },
+      "colors": [
+        "wit"
+      ],
+      "materials": [
+        "mesh",
+        "hout"
+      ]
+    }
+  },
+  {
+    "store_id": "decor-house",
+    "shopify_id": "gen-decor-house-300",
+    "title": "Stoel Wood&Steel",
+    "description": "Stoel van Wood&Steel met hoogwaardige afwerking.",
+    "vendor": "Wood&Steel",
+    "product_type": "Stoel",
+    "price": 1358.94,
+    "image_url": null,
+    "tags": [
+      "stoel",
+      "wood&steel"
+    ],
+    "status": "active",
+    "product_attributes": {
+      "colors": [
+        "groen",
+        "grijs"
+      ],
+      "materials": [
+        "eiken",
+        "hout"
+      ]
+    }
+  }
+]

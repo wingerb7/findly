@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Findly – Conversational Search (zonder chat UI)</title>
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --muted: #e2e8f0;
+        --text: #0f172a;
+        --subtle: #475569;
+        --chip: #f1f5f9;
+        --chip-text: #334155;
+        --primary: #0f172a;
+        --primary-contrast: #ffffff;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: var(--bg); color: var(--text); }
+      .container { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+      .title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+      h1 { font-size: 22px; margin: 0; font-weight: 600; }
+      .modes { display: flex; gap: 8px; }
+      .btn { border: 1px solid var(--muted); background: #fff; color: var(--text); border-radius: 999px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+      .btn.active { background: var(--primary); color: var(--primary-contrast); }
+      .card { background: var(--card); border: 1px solid var(--muted); border-radius: 16px; padding: 12px; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
+      .hint { background: #f1f5f9; border-radius: 12px; padding: 8px 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 12px; color: #334155; }
+      .row { display: flex; align-items: center; gap: 8px; }
+      .input { flex: 1; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--muted); background: #f8fafc; font-size: 14px; outline: none; }
+      .submit { padding: 10px 16px; border-radius: 12px; border: none; background: var(--primary); color: var(--primary-contrast); cursor: pointer; }
+      .chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 6px; }
+      .chip { display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px; background: var(--chip); border-radius: 999px; color: var(--chip-text); font-size: 12px; }
+      .chip button { border: none; background: transparent; cursor: pointer; color: #64748b; }
+      .link { font-size: 12px; color: #475569; text-decoration: underline; border: none; background: transparent; cursor: pointer; }
+      .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0 12px; }
+      .select, .num { padding: 6px 10px; border: 1px solid var(--muted); border-radius: 10px; background: #fff; font-size: 13px; }
+      .results { margin-top: 16px; }
+      .result { padding: 12px; border: 1px solid var(--muted); border-radius: 12px; background: #fff; display: grid; grid-template-columns: 96px 1fr; gap: 12px; }
+      .result + .result { margin-top: 8px; }
+      .thumb { width: 96px; height: 96px; border-radius: 8px; object-fit: cover; background: #e2e8f0; }
+      .muted { color: var(--subtle); font-size: 13px; }
+      pre { background: #0f172a; color: #e5e7eb; padding: 12px; border-radius: 12px; overflow: auto; font-size: 12px; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="title-row">
+        <h1>Findly – Conversational Search (zonder chat UI)</h1>
+      </div>
+
+      <div class="card">
+        <div class="controls">
+          <label>
+            Store:
+            <select id="store" class="select">
+              <option value="home-shop">home-shop</option>
+              <option value="tech-hub">tech-hub</option>
+              <option value="fashion-hq">fashion-hq</option>
+              <option value="decor-house">decor-house</option>
+              <option value="gadget-store">gadget-store</option>
+              <option value="fashion-kaggle" selected>fashion-kaggle</option>
+            </select>
+          </label>
+        </div>
+
+        <form id="searchForm">
+          <div class="hint" style="margin-bottom:8px">
+            <span>Prompt stack (max 4):</span>
+            <div>
+              <button id="clearStack" type="button" class="btn">Reset (nieuw begin)</button>
+            </div>
+          </div>
+          <div id="stack" class="chips"></div>
+          <div class="row" style="margin-top:6px">
+            <input id="query" class="input" placeholder="Voeg prompt toe (bijv. goedkope tafel, 120cm hoog)" />
+            <button id="addPrompt" class="btn" type="button">Voeg toe</button>
+            <button class="submit" type="submit">Zoeken</button>
+          </div>
+          <div id="chips" class="chips"></div>
+          <div id="suggWrap" style="margin-top:8px">
+            <div class="muted">Suggesties</div>
+            <div id="suggestions" class="chips"></div>
+          </div>
+        </form>
+      </div>
+
+      <div style="margin-top:12px" class="muted">
+        Eén flow: bouw een stack van prompts (max 4). Elke toevoeging past de zoekopdracht aan; je kunt items verwijderen of resetten.
+      </div>
+
+      <div style="margin-top:12px">
+        <div class="muted">Request payload</div>
+        <pre id="payload"></pre>
+      </div>
+
+      <div class="results">
+        <div class="muted">Resultaten</div>
+        <div id="results"></div>
+      </div>
+    </div>
+
+    <script>
+      // State
+      const MAX_STACK = 4;
+      let promptStack = [];
+      let refinements = [];
+
+      const $ = (id) => document.getElementById(id);
+      const queryEl = $('query');
+      const chipsEl = $('chips');
+      const stackEl = $('stack');
+      const payloadEl = $('payload');
+      const resultsEl = $('results');
+      const storeEl = $('store');
+
+      function renderStack() {
+        stackEl.innerHTML = '';
+        promptStack.forEach((p, idx) => {
+          const span = document.createElement('span');
+          span.className = 'chip';
+          span.innerHTML = `<span>${p}</span>`;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = '×';
+          btn.onclick = () => { promptStack.splice(idx, 1); render(); submitSearch(); };
+          span.appendChild(btn);
+          stackEl.appendChild(span);
+        });
+        if (promptStack.length >= MAX_STACK) {
+          const warn = document.createElement('span');
+          warn.className = 'muted';
+          warn.style.marginLeft = '6px';
+          warn.textContent = '(max 4 bereikt)';
+          stackEl.appendChild(warn);
+        }
+      }
+
+      function parseChipsFromInput(text) {
+        const s = (text || '').toLowerCase();
+        const chips = new Set(refinements);
+        // extract dimensions like "120 cm" → "120cm"
+        const dims = s.match(/(\d+\s*cm)/g);
+        if (dims) dims.forEach(d => chips.add(d.replace(/\s+/g, '')));
+        if (s.includes('hoog')) chips.add('hoogte');
+        if (s.includes('breed')) chips.add('breedte');
+        if (s.includes('diep')) chips.add('diepte');
+        if (s.includes('diameter')) chips.add('diameter');
+        if (s.includes('goedkoop') || s.includes('budget')) chips.add('budget');
+        if (s.includes('duur') || s.includes('premium')) chips.add('premium');
+        return Array.from(chips);
+      }
+
+      function renderChips() {
+        chipsEl.innerHTML = '';
+        const chips = parseChipsFromInput(queryEl.value);
+        for (const chip of chips) {
+          const span = document.createElement('span');
+          span.className = 'chip';
+          span.innerHTML = `<span>${chip}</span>`;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = '×';
+          btn.onclick = () => {
+            refinements = refinements.filter(c => c !== chip);
+            // also remove from parsed chips by editing input if it's a dimension token
+            if (/^\d+cm$/.test(chip)) {
+              queryEl.value = queryEl.value.replace(new RegExp(`\\b${chip.replace('cm','\\s*cm')}\\b`, 'i'), '').trim();
+            }
+            render();
+          };
+          span.appendChild(btn);
+          chipsEl.appendChild(span);
+        }
+        if (chips.length > 0) {
+          const clear = document.createElement('button');
+          clear.type = 'button';
+          clear.className = 'link';
+          clear.textContent = 'verwijder alle';
+          clear.onclick = () => { refinements = []; render(); };
+          chipsEl.appendChild(clear);
+        }
+      }
+
+      function buildFinalQuery() {
+        return promptStack.join(' ').trim();
+      }
+
+      function renderPayloadPreview() {
+        const payload = {
+          stacked_prompts: [...promptStack],
+          search_query: buildFinalQuery(),
+          refinement_text: queryEl.value || undefined,
+          refinements: parseChipsFromInput(queryEl.value),
+          store_id: storeEl.value,
+        };
+        payloadEl.textContent = JSON.stringify(payload, null, 2);
+      }
+
+      function render() {
+        renderStack();
+        renderChips();
+        renderSuggestions();
+        renderPayloadPreview();
+      }
+
+      async function submitSearch(e) {
+        e && e.preventDefault();
+        const query = buildFinalQuery();
+        if (!query) return;
+
+        const body = {
+          query,
+          page: 1,
+          limit: 25,
+          store_id: storeEl.value || null,
+          stacked_prompts: [...promptStack],
+        };
+
+        renderPayloadPreview();
+        resultsEl.innerHTML = '<div class="muted">Zoeken…</div>';
+
+        try {
+          const res = await fetch('/api/products/search', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(body),
+          });
+          const data = await res.json();
+          showResults(data);
+        } catch (err) {
+          resultsEl.innerHTML = `<div class="muted">Fout: ${String(err)}</div>`;
+        }
+      }
+
+      function showResults(data) {
+        const items = Array.isArray(data?.results) ? data.results : [];
+        if (items.length === 0) {
+          resultsEl.innerHTML = '<div class="muted">Geen resultaten</div>';
+          return;
+        }
+        resultsEl.innerHTML = '';
+        const grid = document.createElement('div');
+        grid.style.display = 'grid';
+        grid.style.gridTemplateColumns = 'repeat(auto-fill, minmax(260px, 1fr))';
+        grid.style.gap = '12px';
+        resultsEl.appendChild(grid);
+        for (const p of items) {
+          const card = document.createElement('div');
+          card.style.border = '1px solid var(--muted)';
+          card.style.borderRadius = '12px';
+          card.style.background = '#fff';
+          card.style.overflow = 'hidden';
+          const img = document.createElement('img');
+          img.className = 'thumb';
+          img.style.width = '100%';
+          img.style.height = '220px';
+          img.src = p.image_url || '/static/demo_images/100.png';
+          img.alt = p.title || '';
+          const meta = document.createElement('div');
+          meta.style.padding = '10px 12px';
+          const title = (p.title || '').toString();
+          const desc = (p.description || '').toString();
+          const descShort = desc.length > 90 ? desc.slice(0, 90) + '…' : desc;
+          meta.innerHTML = `
+            <div class=\"muted\" style=\"font-size:12px\">${p.vendor || ''} • ${p.product_type || ''} • ${p.store_id || ''}</div>
+            <div style=\"font-weight:600; margin-top:4px\">${title}</div>
+            <div class=\"muted\" style=\"margin:4px 0\">${descShort || ''}</div>
+            <div style=\"font-weight:600\">€${p.price != null ? Number(p.price).toFixed(2) : '—'}</div>
+          `;
+          card.appendChild(img);
+          card.appendChild(meta);
+          grid.appendChild(card);
+        }
+      }
+
+      // Suggestions (max 3-5)
+      async function fetchSuggestions(limit=4) {
+        const current = encodeURIComponent(promptStack.join(','));
+        const sid = encodeURIComponent(storeEl.value || '');
+        const url = `/api/analytics/suggestions?store_id=${sid}&limit=${limit}&current=${current}`;
+        try {
+          const res = await fetch(url);
+          const data = await res.json();
+          const arr = Array.isArray(data?.suggestions) ? data.suggestions : [];
+          // filter out items already present in stack/chips
+          const present = new Set([
+            ...promptStack.map(s => s.toLowerCase()),
+            ...parseChipsFromInput(queryEl.value).map(s => s.toLowerCase())
+          ]);
+          return arr.filter(s => typeof s === 'string' && !present.has(s.toLowerCase())).slice(0, limit);
+        } catch (e) {
+          return [];
+        }
+      }
+
+      async function renderSuggestions() {
+        const wrap = document.getElementById('suggWrap');
+        const box = document.getElementById('suggestions');
+        if (promptStack.length >= MAX_STACK) {
+          wrap.style.display = 'none';
+          box.innerHTML = '';
+          return;
+        }
+        wrap.style.display = '';
+        box.innerHTML = '';
+        const sugs = await fetchSuggestions(4);
+        sugs.forEach(s => {
+          const span = document.createElement('span');
+          span.className = 'chip';
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = '+';
+          btn.onclick = () => { if (promptStack.length < MAX_STACK) { promptStack.push(s); render(); submitSearch(); } };
+          span.innerHTML = `<span>${s}</span>`;
+          span.appendChild(btn);
+          box.appendChild(span);
+        });
+      }
+
+      // Wire events
+      function addPromptFromInput() {
+        const text = (queryEl.value || '').trim();
+        if (!text) return;
+        if (promptStack.length >= MAX_STACK) return;
+        promptStack.push(text);
+        queryEl.value = '';
+        render();
+      }
+      $('addPrompt').onclick = () => { addPromptFromInput(); submitSearch(); };
+      $('clearStack').onclick = () => { promptStack = []; refinements = []; queryEl.value = ''; render(); submitSearch(); };
+      $('searchForm').addEventListener('submit', submitSearch);
+      queryEl.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && !e.shiftKey) {
+          e.preventDefault();
+          addPromptFromInput();
+          submitSearch();
+        }
+      });
+      queryEl.addEventListener('input', () => { renderChips(); renderPayloadPreview(); });
+
+      // Init
+      promptStack = [];
+      render();
+    </script>
+  </body>
+  </html>
+

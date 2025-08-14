@@ -1,0 +1,69 @@
+[
+  {
+    "store_id": "home-shop",
+    "shopify_id": "tbl-001",
+    "title": "Eettafel Hout 120x75",
+    "description": "Massief eiken eettafel.",
+    "vendor": "CasaNova",
+    "product_type": "Tafel",
+    "price": 499.0,
+    "image_url": null,
+    "tags": ["tafel", "eiken", "eetkamer"],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {"width": "120 cm", "height": "75 cm", "depth": "80 cm"},
+      "materials": ["eiken"],
+      "colors": ["natuurlijk"]
+    }
+  },
+  {
+    "store_id": "home-shop",
+    "shopify_id": "tbl-002",
+    "title": "Salontafel Rond 90cm",
+    "description": "Ronde salontafel met metalen onderstel.",
+    "vendor": "CasaNova",
+    "product_type": "Tafel",
+    "price": 249.0,
+    "image_url": null,
+    "tags": ["tafel", "salon", "rond"],
+    "status": "active",
+    "product_attributes": {
+      "dimensions": {"diameter": "90 cm", "height": "40 cm"},
+      "materials": ["hout", "metaal"],
+      "colors": ["zwart"]
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "lt-001",
+    "title": "Laptop X15 i7 16GB 512GB",
+    "description": "15 inch laptop voor professionals.",
+    "vendor": "BrandX",
+    "product_type": "Laptop",
+    "price": 1299.0,
+    "image_url": null,
+    "tags": ["laptop", "i7", "16gb", "ssd"],
+    "status": "active",
+    "product_attributes": {
+      "specs": {"cpu": "Intel i7", "ram": "16GB", "storage": "512GB SSD", "gpu": "RTX 4050"},
+      "dimensions": {"width": "35.5 cm", "height": "1.8 cm", "depth": "23.5 cm"}
+    }
+  },
+  {
+    "store_id": "tech-hub",
+    "shopify_id": "lt-002",
+    "title": "Laptop A14 i5 8GB 256GB",
+    "description": "14 inch laptop student.",
+    "vendor": "BrandY",
+    "product_type": "Laptop",
+    "price": 799.0,
+    "image_url": null,
+    "tags": ["laptop", "i5", "8gb", "ssd"],
+    "status": "active",
+    "product_attributes": {
+      "specs": {"cpu": "Intel i5", "ram": "8GB", "storage": "256GB SSD"}
+    }
+  }
+]
+
+

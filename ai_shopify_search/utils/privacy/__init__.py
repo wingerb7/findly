@@ -10,21 +10,21 @@ Contains privacy-related utilities:
 """
 
 from .privacy_utils import (
-    sanitize_log_data,
+    PRIVACY_CONFIG,
+    DataRetentionManager,
     anonymize_ip,
-    sanitize_user_agent,
     generate_session_id,
     is_session_expired,
-    DataRetentionManager,
-    PRIVACY_CONFIG
+    sanitize_log_data,
+    sanitize_user_agent,
 )
 
 __all__ = [
-    'sanitize_log_data',
-    'anonymize_ip',
-    'sanitize_user_agent',
-    'generate_session_id',
-    'is_session_expired',
-    'DataRetentionManager',
-    'PRIVACY_CONFIG'
-] 
+    "sanitize_log_data",
+    "anonymize_ip",
+    "sanitize_user_agent",
+    "generate_session_id",
+    "is_session_expired",
+    "DataRetentionManager",
+    "PRIVACY_CONFIG",
+]
